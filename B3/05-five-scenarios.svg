@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title description">
+  <title id="title">五個情境的驗證結果</title>
+  <desc id="description">新的 firing 告警先送原始告警再補診斷；同一個 fingerprint 再來只送原始告警；resolved 不診斷；一次 5 條只診斷 3 條；LLM 逾時則補一則診斷失敗。</desc>
+  <rect width="1000" height="1000" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">五個情境的驗證結果</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">原始告警永遠先送，診斷依條件補</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">1. 新的 firing</text>
+    <rect x="50" y="200" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="200" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">原始告警</text>
+    <path d="M356 240 L544 240" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 230 L544 240 L532 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="450" y="226" font-size="22" fill="#3d607d" text-anchor="middle">接著</text>
+    <rect x="550" y="200" width="400" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="750" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">補一則診斷</text>
+    <text x="50" y="350" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">2. 同一個 fingerprint 再來</text>
+    <rect x="50" y="370" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="200" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">原始告警</text>
+    <path d="M356 410 L544 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 400 L544 410 L532 420" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="450" y="396" font-size="22" fill="#3d607d" text-anchor="middle">略過</text>
+    <rect x="550" y="370" width="400" height="80" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="750" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">不再診斷</text>
+    <text x="50" y="520" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">3. resolved</text>
+    <rect x="50" y="540" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="200" y="589.1" font-size="26" fill="#172b40" text-anchor="middle">原始 resolved</text>
+    <path d="M356 580 L544 580" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 570 L544 580 L532 590" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="450" y="566" font-size="22" fill="#3d607d" text-anchor="middle">略過</text>
+    <rect x="550" y="540" width="400" height="80" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="750" y="589.1" font-size="26" fill="#172b40" text-anchor="middle">沒有診斷</text>
+    <text x="50" y="690" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">4. 一次 5 條</text>
+    <rect x="50" y="710" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="200" y="759.1" font-size="26" fill="#172b40" text-anchor="middle">5 條合成一則</text>
+    <path d="M356 750 L544 750" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 740 L544 750 L532 760" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="450" y="736" font-size="22" fill="#3d607d" text-anchor="middle">上限</text>
+    <rect x="550" y="710" width="400" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="750" y="759.1" font-size="26" fill="#172b40" text-anchor="middle">只診斷 3 條</text>
+    <text x="50" y="860" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">5. LLM 逾時</text>
+    <rect x="50" y="880" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="200" y="929.1" font-size="26" fill="#172b40" text-anchor="middle">原始告警</text>
+    <path d="M356 920 L544 920" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 910 L544 920 L532 930" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="450" y="906" font-size="22" fill="#3d607d" text-anchor="middle">失敗</text>
+    <rect x="550" y="880" width="400" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="750" y="929.1" font-size="26" fill="#172b40" text-anchor="middle">補一則「診斷失敗」</text>
+  </g>
+</svg>

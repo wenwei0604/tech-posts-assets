@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title description">
+  <title id="title">怎麼確認自建映像相容</title>
+  <desc id="description">先用原始映像寫入一筆測試資料，再讓自建映像掛上同一個 volume，讀回資料並確認 data_directory 不變，最後建立擴充並跑向量運算。</desc>
+  <rect width="1000" height="749" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">怎麼確認自建映像相容</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">在斷網的隔離容器與全新測試 volume 上做</text>
+    <rect x="180" y="150" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① 原始映像寫入測試資料</text>
+    <path d="M500 236 L500 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 274 L500 286 L510 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="290" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② 自建映像掛上同一個 volume</text>
+    <path d="M500 376 L500 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 414 L500 426 L510 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="430" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="475.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">③ 讀回資料</text>
+    <text x="500" y="513.2" font-size="24" fill="#4a5d70" text-anchor="middle">data_directory 不變</text>
+    <path d="M500 545 L500 595" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 583 L500 595 L510 583" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="599" width="640" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="648.8" font-size="28" fill="#172b40" text-anchor="middle">④ 建立擴充，跑向量運算</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="754" viewBox="0 0 1000 754" role="img" aria-labelledby="title description">
+  <title id="title">三種產生 token 的方式</title>
+  <desc id="description">kubectl create token 預設 1 小時；加上 --duration=8760h 會得到一年，沒有被截短；service-account-token 類型的 Secret 沒有 exp，不會過期。</desc>
+  <rect width="1000" height="754" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">三種產生 token 的方式</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">在全新的 k3s v1.31.5 實測</text>
+    <text x="280" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">產生方式</text>
+    <text x="800" y="180" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">有效期限</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">預設</text>
+    <rect x="50" y="244" width="460" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="280" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">kubectl create token</text>
+    <path d="M516 284 L644 284" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M632 274 L644 284 L632 294" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="244" width="300" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">1 小時</text>
+    <text x="50" y="394" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">指定期限</text>
+    <rect x="50" y="414" width="460" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="280" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">--duration=8760h</text>
+    <path d="M516 454 L644 454" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M632 444 L644 454 L632 464" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="414" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="800" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">一年，沒被截短</text>
+    <text x="50" y="564" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">Secret</text>
+    <rect x="50" y="584" width="460" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="280" y="633.1" font-size="26" fill="#172b40" text-anchor="middle">service-account-token</text>
+    <path d="M516 624 L644 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M632 614 L644 624 L632 634" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="584" width="300" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="800" y="633.1" font-size="26" fill="#172b40" text-anchor="middle">不會過期</text>
+    <text x="500" y="706" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">長效 token 等於叢集鑰匙，不要貼出來</text>
+  </g>
+</svg>

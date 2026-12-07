@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="807" viewBox="0 0 1000 807" role="img" aria-labelledby="title description">
+  <title id="title">系統碟為什麼慢慢被吃滿</title>
+  <desc id="description">k3d image import 把映像塞進每個節點，3 個節點就存 3 份；固定 tag 重建後舊版變成 none 繼續留著，而 kubelet 預設要到磁碟 85% 才開始回收，舊映像就一路堆積。</desc>
+  <rect width="1000" height="807" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">系統碟為什麼慢慢被吃滿</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">份數乘上節點數，舊版又等不到回收</text>
+    <rect x="180" y="150" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">k3d image import</text>
+    <path d="M500 236 L500 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 274 L500 286 L510 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="290" width="640" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="500" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">每個節點各存一份</text>
+    <text x="500" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">3 個節點 × 1 GB = 3 GB</text>
+    <path d="M500 405 L500 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 443 L500 455 L510 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="459" width="640" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="500" y="504.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">同一個 tag 重建</text>
+    <text x="500" y="542.2" font-size="24" fill="#4a5d70" text-anchor="middle">舊版變成 &lt;none&gt;</text>
+    <path d="M500 574 L500 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 612 L500 624 L510 612" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="628" width="640" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="500" y="673.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">磁碟到 85% 才回收</text>
+    <text x="500" y="711.2" font-size="24" fill="#4a5d70" text-anchor="middle">系統碟快滿</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description">
+  <title id="title">主題 ID 要帶回設定來源</title>
+  <desc id="description">先在 BotFather 開啟 Threaded Mode，用 dm_topics 宣告主題，建立後取得 thread_id；設定檔由外部產生並在啟動時覆蓋的話，要把 ID 寫回設定來源，否則重啟時又嘗試建立主題。</desc>
+  <rect width="1000" height="720" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">主題 ID 要帶回設定來源</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">不然每次重啟都會再建主題</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">BotFather 開啟 Threaded Mode</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">dm_topics 宣告主題</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">建立後取得 thread_id</text>
+    <path d="M310 516 L310 566" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 554 L310 566 L320 554" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="570" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="619.8" font-size="28" fill="#172b40" text-anchor="middle">把 ID 寫回設定來源</text>
+    <path d="M564 610 L646 610" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 600 L646 610 L634 620" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="558" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="601.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">沒寫回</text>
+    <text x="805" y="636.65" font-size="22" fill="#4a5d70" text-anchor="middle">重啟又建主題</text>
+  </g>
+</svg>

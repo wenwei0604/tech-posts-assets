@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title description">
+  <title id="title">安裝後依序確認三個地方</title>
+  <desc id="description">先確認 monitoring namespace 的 Pod 都在跑，再登入 Grafana 看 Dashboards，最後到 Prometheus 的 Alerts 頁確認只有永遠觸發的 Watchdog；有其他規則 firing 時，先看 k3s 不適用的抓取設定。</desc>
+  <rect width="1000" height="580" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">安裝後依序確認三個地方</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Alerts 頁只剩 Watchdog 才是正常</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① Pod 都在跑</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② Grafana 看得到 Dashboards</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">③ Alerts 頁只有 Watchdog</text>
+    <path d="M564 470 L646 470" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 460 L646 470 L634 480" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="456" font-size="22" fill="#b45f1c" text-anchor="start">不是</text>
+    <rect x="650" y="418" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="461.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">其他規則 firing</text>
+    <text x="805" y="496.65" font-size="22" fill="#4a5d70" text-anchor="middle">先看第五關坑 1</text>
+  </g>
+</svg>

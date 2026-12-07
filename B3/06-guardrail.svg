@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="title description">
+  <title id="title">限制要寫在程式裡，不是 prompt 裡</title>
+  <desc id="description">只在 prompt 寫「不要建議改動系統的指令」，模型仍可能違反；把限制放在接收端，讓它沒有執行任何東西的能力，LLM 的輸出只當文字送出，日後的查詢工具也維持唯讀。</desc>
+  <rect width="1000" height="480" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">限制要寫在程式裡，不是 prompt 裡</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">prompt 是請求，模型不一定照做</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只靠 prompt</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">寫明不要改動系統</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">模型不一定照做</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">放在接收端</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">接收端沒有執行能力</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">輸出只當文字送出</text>
+    <path d="M500 150 L500 450" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

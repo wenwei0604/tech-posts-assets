@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="807" viewBox="0 0 1000 807" role="img" aria-labelledby="title description">
+  <title id="title">一個請求怎麼找到後端</title>
+  <desc id="description">使用者開啟網址後，請求先進入口的 controller，再依主機名稱或路徑比對路由規則，最後轉給後端 Service；路線一換的是 controller，路線二連規則的格式一起換成 Gateway 與 HTTPRoute。</desc>
+  <rect width="1000" height="807" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一個請求怎麼找到後端</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">兩條路線換掉的是不同的東西</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">使用者開啟</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">https://app.example.com</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">入口 controller</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">接待員</text>
+    <path d="M564 373.5 L646 373.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 363.5 L646 373.5 L634 383.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="333.5" width="310" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="805" y="382.6" font-size="26" fill="#172b40" text-anchor="middle">路線一換這裡</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="488" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">比對主機名稱或路徑</text>
+    <text x="310" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">Ingress 或 HTTPRoute</text>
+    <path d="M564 542.5 L646 542.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 532.5 L646 542.5 L634 552.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="490.5" width="310" height="104" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="805" y="534.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">路線二連這裡</text>
+    <text x="805" y="569.15" font-size="22" fill="#4a5d70" text-anchor="middle">的格式一起換</text>
+    <path d="M310 603 L310 653" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 641 L310 653 L320 641" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="657" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="706.8" font-size="28" fill="#172b40" text-anchor="middle">後端 Service</text>
+  </g>
+</svg>

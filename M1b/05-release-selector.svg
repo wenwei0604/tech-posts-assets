@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-labelledby="title description">
+  <title id="title">別的 release 的 ServiceMonitor 為什麼被忽略</title>
+  <desc id="description">預設只選帶這個 chart release 標籤的 ServiceMonitor，其他 Helm release 的目標不會出現在 Targets；把三個 NilUsesHelmValues 設成 false 就不依 release 過濾，但仍要搭配 namespace 選擇與權限。</desc>
+  <rect width="1000" height="538" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">別的 release 的 ServiceMonitor 為什麼被忽略</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">預設只選同一個 release 標籤</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">預設</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">其他 release 的</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">ServiceMonitor</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">release 標籤不同</text>
+    <text x="265" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">被篩掉</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">NilUsesHelmValues: false</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">其他 release 的</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">ServiceMonitor</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">一起抓</text>
+    <text x="735" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">仍看 namespace 與權限</text>
+    <path d="M500 150 L500 508" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

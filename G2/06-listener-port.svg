@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="584" viewBox="0 0 1000 584" role="img" aria-labelledby="title description">
+  <title id="title">listener 要對準內部的 entrypoint</title>
+  <desc id="description">外部的 80 與 443 會轉到 Traefik 內部 entrypoint 的 8000 與 8443，Gateway 的 listener 要寫 8000、8443；寫成 80、443 就對不上。</desc>
+  <rect width="1000" height="584" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">listener 要對準內部的 entrypoint</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">不是照抄外部的 80、443</text>
+    <text x="150" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">外部埠</text>
+    <text x="500" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">entrypoint</text>
+    <text x="850" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">listener</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">HTTP</text>
+    <rect x="50" y="244" width="200" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="150" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">80</text>
+    <path d="M256 284 L394 284" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M382 274 L394 284 L382 294" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="325" y="270" font-size="22" fill="#3d607d" text-anchor="middle">轉到</text>
+    <rect x="400" y="244" width="200" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">8000</text>
+    <path d="M606 284 L744 284" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M732 274 L744 284 L732 294" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="675" y="270" font-size="22" fill="#3d607d" text-anchor="middle">寫成</text>
+    <rect x="750" y="244" width="200" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="850" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">8000</text>
+    <text x="50" y="394" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">HTTPS</text>
+    <rect x="50" y="414" width="200" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="150" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">443</text>
+    <path d="M256 454 L394 454" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M382 444 L394 454 L382 464" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="325" y="440" font-size="22" fill="#3d607d" text-anchor="middle">轉到</text>
+    <rect x="400" y="414" width="200" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">8443</text>
+    <path d="M606 454 L744 454" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M732 444 L744 454 L732 464" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="675" y="440" font-size="22" fill="#3d607d" text-anchor="middle">寫成</text>
+    <rect x="750" y="414" width="200" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="850" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">8443</text>
+    <text x="500" y="536" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">listener 寫 80、443 就對不上</text>
+  </g>
+</svg>

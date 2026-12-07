@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="860" viewBox="0 0 1000 860" role="img" aria-labelledby="title description">
+  <title id="title">用兩批假日誌驗證</title>
+  <desc id="description">第一批日誌建立樣板基準；同一批再跑一次沒有新樣板，不通知；換成多一種新錯誤的第二批，只印出那一個新樣板。</desc>
+  <rect width="1000" height="860" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">用兩批假日誌驗證</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">基準建好後，只有新句型會被印出</text>
+    <rect x="180" y="150" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">第一批：建立基準</text>
+    <path d="M500 236 L500 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 274 L500 286 L510 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="290" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">同一批再跑一次</text>
+    <path d="M500 376 L500 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 414 L500 426 L510 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="430" width="640" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">沒有新樣板，不通知</text>
+    <path d="M500 516 L500 566" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 554 L500 566 L510 554" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="570" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="619.8" font-size="28" fill="#172b40" text-anchor="middle">第二批：多一種新錯誤</text>
+    <path d="M500 656 L500 706" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 694 L500 706 L510 694" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="710" width="640" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="759.8" font-size="28" fill="#172b40" text-anchor="middle">只印出那一個新樣板</text>
+  </g>
+</svg>

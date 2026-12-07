@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="609" viewBox="0 0 1000 609" role="img" aria-labelledby="title description">
+  <title id="title">k3d 把每個節點包成一個容器</title>
+  <desc id="description">主機上的 Docker 跑三個容器，一個是控制平面、兩個是工作節點，合起來是一個 k3s 叢集；主機資料夾掛進節點，PV 資料寫在主機上，重建節點容器後仍在。</desc>
+  <rect width="1000" height="609" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">k3d 把每個節點包成一個容器</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">多節點靠容器，資料靠掛進來的主機資料夾</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">主機上的 Docker</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">三個容器 = 三個節點</text>
+    <text x="310" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">1 個控制平面、2 個工作節點</text>
+    <path d="M564 344.5 L646 344.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 334.5 L646 344.5 L634 354.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="330.5" font-size="22" fill="#2f7d4f" text-anchor="start">掛載</text>
+    <rect x="650" y="292.5" width="310" height="104" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="805" y="336.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">主機資料夾</text>
+    <text x="805" y="371.15" font-size="22" fill="#4a5d70" text-anchor="middle">掛進節點存 PV</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="459" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">一個 k3s 叢集</text>
+  </g>
+</svg>

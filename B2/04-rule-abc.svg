@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="807" viewBox="0 0 1000 807" role="img" aria-labelledby="title description">
+  <title id="title">一條告警規則的三段</title>
+  <desc id="description">A 從 Prometheus 或 Loki 查出原始數字，B 用 reduce 整理成一個值，C 和門檻比較；condition 指向 C，C 成立時規則 firing，交給通知策略送到聯絡點。</desc>
+  <rect width="1000" height="807" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一條告警規則的三段</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">以 C 的結果當作判斷依據</text>
+    <rect x="180" y="150" width="640" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">A：查詢資料</text>
+    <text x="500" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">Prometheus 或 Loki</text>
+    <path d="M500 265 L500 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 303 L500 315 L510 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="319" width="640" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">B：reduce</text>
+    <text x="500" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">整理成一個值</text>
+    <path d="M500 434 L500 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 472 L500 484 L510 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="488" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">C：threshold</text>
+    <text x="500" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">B 大於 0？</text>
+    <path d="M500 603 L500 653" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 641 L500 653 L510 641" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="514" y="639" font-size="24" fill="#3d607d" text-anchor="start">condition: C</text>
+    <rect x="180" y="657" width="640" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="706.8" font-size="28" fill="#172b40" text-anchor="middle">firing，交給通知策略</text>
+  </g>
+</svg>

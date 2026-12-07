@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="667" viewBox="0 0 1000 667" role="img" aria-labelledby="title description">
+  <title id="title">由內往外驗證日誌有沒有進來</title>
+  <desc id="description">先經 service proxy 問 Loki 有沒有收到 label，再查 namespace 為 monitoring 的日誌確認有內容；叢集已有 Grafana 時，再新增 Loki 資料來源並在 Explore 查詢。</desc>
+  <rect width="1000" height="667" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">由內往外驗證日誌有沒有進來</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Grafana 是選用的最後一步</text>
+    <rect x="180" y="150" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">① Loki 收到 label 了嗎</text>
+    <text x="500" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">service proxy 查 labels</text>
+    <path d="M500 265 L500 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 303 L500 315 L510 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="319" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">② 查得到實際日誌嗎</text>
+    <text x="500" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">{namespace="monitoring"}</text>
+    <path d="M500 434 L500 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 472 L500 484 L510 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="488" width="640" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">③ 選用：接上 Grafana</text>
+    <text x="500" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">Explore 用 LogQL 查</text>
+  </g>
+</svg>

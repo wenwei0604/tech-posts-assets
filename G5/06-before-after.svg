@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="519" viewBox="0 0 1000 519" role="img" aria-labelledby="title description">
+  <title id="title">名稱和憑證分開改善</title>
+  <desc id="description">名稱從每台電腦改 hosts 檔，改成交給 DNS 管理；憑證從每次都有警告的自簽，改成由受信任的憑證機構簽發，並用 DNS-01 驗證網域，不必把網頁服務開到公網。</desc>
+  <rect width="1000" height="519" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">名稱和憑證分開改善</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">一個交給 DNS，一個交給受信任的 CA</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">名稱</text>
+    <rect x="50" y="200" width="340" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="220" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">每台電腦改 hosts</text>
+    <path d="M396 240 L544 240" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 230 L544 240 L532 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="470" y="226" font-size="22" fill="#3d607d" text-anchor="middle">改成</text>
+    <rect x="550" y="200" width="400" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="750" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">交給 DNS 管理</text>
+    <text x="50" y="350" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">憑證</text>
+    <rect x="50" y="370" width="340" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="220" y="433.6" font-size="26" fill="#172b40" text-anchor="middle">自簽，每次都警告</text>
+    <path d="M396 424.5 L544 424.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 414.5 L544 424.5 L532 434.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="470" y="410.5" font-size="22" fill="#3d607d" text-anchor="middle">改成</text>
+    <rect x="550" y="370" width="400" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="750" y="416.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">受信任的 CA 簽發</text>
+    <text x="750" y="451.15" font-size="22" fill="#4a5d70" text-anchor="middle">DNS-01 驗證網域</text>
+  </g>
+</svg>
