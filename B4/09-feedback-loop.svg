@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="778" viewBox="0 0 1000 778" role="img" aria-labelledby="title description">
+  <title id="title">偵測器學到自己的輸出</title>
+  <desc id="description">偵測器把通知印到 stdout，Loki 收集了它所在的 namespace，下一輪撈到上一輪的通知並學成新樣板又通知一次，形成無限循環；查詢時排除偵測器自己的 container 與 Loki 自己的日誌。</desc>
+  <rect width="1000" height="778" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">偵測器學到自己的輸出</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">通知文字被撈回來，又變成新樣板</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">偵測器把通知印到 stdout</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">Loki 收集到這些輸出</text>
+    <path d="M564 330 L646 330" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 320 L646 330 L634 340" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="316" font-size="22" fill="#2f7d4f" text-anchor="start">解法</text>
+    <rect x="650" y="278" width="310" height="104" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="805" y="321.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">排除偵測器與</text>
+    <text x="805" y="356.65" font-size="22" fill="#4a5d70" text-anchor="middle">Loki 自己的日誌</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="475.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">下一輪撈回來</text>
+    <text x="310" y="513.2" font-size="24" fill="#4a5d70" text-anchor="middle">學成新樣板</text>
+    <path d="M310 545 L310 595" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 583 L310 595 L320 583" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="599" width="500" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="644.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">又通知一次</text>
+    <text x="310" y="682.2" font-size="24" fill="#4a5d70" text-anchor="middle">無限循環</text>
+  </g>
+</svg>

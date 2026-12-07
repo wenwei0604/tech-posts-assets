@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="778" viewBox="0 0 1000 778" role="img" aria-labelledby="title description">
+  <title id="title">Rancher 是怎麼壞到換掉的</title>
+  <desc id="description">Rancher 預設帶入多叢集管理、Fleet、Turtles 與內嵌的 Cluster API controller；兩套內嵌 controller 的 CRD storedVersions 衝突，造成好幾天的 CrashLoopBackOff，正式解法是破壞性的清理工具，最後整個換掉。</desc>
+  <rect width="1000" height="778" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">Rancher 是怎麼壞到換掉的</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">為了看叢集，裝了整個多叢集平台</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">預設帶入多叢集元件</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">Fleet、Turtles、CAPI</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">兩套 CAPI controller</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">CRD 版本衝突</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="488" width="500" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="537.8" font-size="28" fill="#172b40" text-anchor="middle">CrashLoopBackOff 好幾天</text>
+    <path d="M564 528 L646 528" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 518 L646 528 L634 538" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="476" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="519.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">正式解法是</text>
+    <text x="805" y="554.65" font-size="22" fill="#4a5d70" text-anchor="middle">破壞性清理</text>
+    <path d="M310 574 L310 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 612 L310 624 L320 612" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="628" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="677.8" font-size="28" fill="#172b40" text-anchor="middle">整個換掉</text>
+  </g>
+</svg>

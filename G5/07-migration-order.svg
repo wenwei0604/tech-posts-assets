@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="860" viewBox="0 0 1000 860" role="img" aria-labelledby="title description">
+  <title id="title">依序遷移，每一層單獨確認</title>
+  <desc id="description">先確認每台裝置都能解析名稱，再用 staging 測通申請流程，接著換正式核發並讓入口引用憑證，最後分別檢查憑證名稱與簽發者，並從實際裝置打開網址確認；staging 憑證仍有警告是正常的。</desc>
+  <rect width="1000" height="860" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">依序遷移，每一層單獨確認</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">先 DNS，再憑證，最後看實際裝置</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① 每台裝置都能解析名稱</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② staging 測通申請流程</text>
+    <path d="M564 330 L646 330" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 320 L646 330 L634 340" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="278" width="310" height="104" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="805" y="321.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">仍有警告</text>
+    <text x="805" y="356.65" font-size="22" fill="#4a5d70" text-anchor="middle">是正常的</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">③ 換正式核發，入口引用憑證</text>
+    <path d="M310 516 L310 566" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 554 L310 566 L320 554" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="570" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="619.8" font-size="28" fill="#172b40" text-anchor="middle">④ 分別檢查名稱與簽發者</text>
+    <path d="M310 656 L310 706" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 694 L310 706 L320 694" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="710" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="759.8" font-size="28" fill="#172b40" text-anchor="middle">⑤ 從實際裝置打開網址</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="778" viewBox="0 0 1000 778" role="img" aria-labelledby="title description">
+  <title id="title">準備主機的三個步驟</title>
+  <desc id="description">先用 Docker 官方套件庫裝 Docker 並加入 docker 群組，登出再登入才生效；接著在建叢集前設定 log 輪替，已有 daemon.json 時用 jq 合併；最後裝 kubectl、helm、k3d。</desc>
+  <rect width="1000" height="778" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">準備主機的三個步驟</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">log 輪替要在建叢集之前設好</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">步驟一：裝 Docker</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">加入 docker 群組</text>
+    <path d="M564 204.5 L646 204.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 194.5 L646 204.5 L634 214.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="152.5" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="196.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">登出再登入</text>
+    <text x="805" y="231.15" font-size="22" fill="#4a5d70" text-anchor="middle">群組才生效</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">步驟二：設定 log 輪替</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">每個容器最多 5 個 10 MB 檔</text>
+    <path d="M564 373.5 L646 373.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 363.5 L646 373.5 L634 383.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="321.5" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="365.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">已有 daemon.json</text>
+    <text x="805" y="400.15" font-size="22" fill="#4a5d70" text-anchor="middle">用 jq 合併</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="488" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="537.8" font-size="28" fill="#172b40" text-anchor="middle">步驟三：裝 kubectl、helm、k3d</text>
+    <path d="M310 574 L310 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 612 L310 624 L320 612" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="628" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="677.8" font-size="28" fill="#172b40" text-anchor="middle">可以建叢集了</text>
+  </g>
+</svg>

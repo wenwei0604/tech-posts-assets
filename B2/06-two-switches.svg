@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="708" viewBox="0 0 1000 708" role="img" aria-labelledby="title description">
+  <title id="title">關掉 Alertmanager 要關兩個地方</title>
+  <desc id="description">只把 Alertmanager 關掉時，預設規則 PrometheusNotConnectedToAlertmanagers 仍會渲染，10 分鐘後一直亮；同時在 defaultRules.disabled 關掉這條規則，才不會誤報。</desc>
+  <rect width="1000" height="708" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">關掉 Alertmanager 要關兩個地方</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">漏掉第二個，10 分鐘後就一直亮</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只關 Alertmanager</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">alertmanager</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">enabled: false</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">沒連到 Alertmanager</text>
+    <text x="265" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">的規則仍在</text>
+    <path d="M265 514 L265 594" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 582 L265 594 L275 582" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="598" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="647.8" font-size="28" fill="#172b40" text-anchor="middle">10 分鐘後一直亮</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">兩個都關</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">alertmanager</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">enabled: false</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">defaultRules.disabled</text>
+    <text x="735" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">關掉那條規則</text>
+    <path d="M735 514 L735 594" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 582 L735 594 L745 582" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="598" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="647.8" font-size="28" fill="#172b40" text-anchor="middle">不會誤報</text>
+    <path d="M500 150 L500 678" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title description">
+  <title id="title">清節點上的舊映像，順序很重要</title>
+  <desc id="description">先把所有映像 push 進 registry，確認節點能從 registry 拉到，再交給 kubelet 的 GC 回收節點快取；映像還沒進 registry 就在節點跑 crictl rmi --prune，被刪的映像拉不回來，之後 ImagePullBackOff。</desc>
+  <rect width="1000" height="580" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">清節點上的舊映像，順序很重要</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">先有 registry 可以拉，再讓 kubelet 清</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① 所有映像 push 進 registry</text>
+    <path d="M564 190 L646 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 180 L646 190 L634 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="176" font-size="22" fill="#b45f1c" text-anchor="start">跳過</text>
+    <rect x="650" y="120.5" width="310" height="139" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="164" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">先跑 crictl rmi</text>
+    <text x="805" y="199.1" font-size="22" fill="#4a5d70" text-anchor="middle">--prune</text>
+    <text x="805" y="234.2" font-size="22" fill="#4a5d70" text-anchor="middle">→ ImagePullBackOff</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② 確認節點拉得到</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">③ 交給 kubelet GC 清快取</text>
+  </g>
+</svg>

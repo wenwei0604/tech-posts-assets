@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="609" viewBox="0 0 1000 609" role="img" aria-labelledby="title description">
+  <title id="title">Portainer 的 Helm 頁面吃光記憶體</title>
+  <desc id="description">點進 Portainer 的 Kubernetes Helm 頁面會讀取 Helm repository 的 index，記憶體瞬間飆高；上限 512Mi 時 Pod 連續三次 OOMKilled，調到 1Gi 仍反覆 OOM。</desc>
+  <rect width="1000" height="609" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">Portainer 的 Helm 頁面吃光記憶體</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">加記憶體也撐不住</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">點進 Helm 頁面</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">讀取 repository index</text>
+    <text x="310" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">記憶體瞬間飆高</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="459" width="500" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">OOMKilled</text>
+    <path d="M564 499 L646 499" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 489 L646 499 L634 509" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="447" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="490.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">512Mi：連續三次</text>
+    <text x="805" y="525.65" font-size="22" fill="#4a5d70" text-anchor="middle">1Gi：還是反覆 OOM</text>
+  </g>
+</svg>

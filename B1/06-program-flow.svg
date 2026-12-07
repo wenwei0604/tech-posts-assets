@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title description">
+  <title id="title">通知程式的四個步驟</title>
+  <desc id="description">先檢查標題、文字與全部目的地名稱，有錯就在送出前整次拒絕；接著判斷要不要寄 Email，再逐一送聊天訊息並各自留下結果，最後把所有結果一起回傳。</desc>
+  <rect width="1000" height="749" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">通知程式的四個步驟</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">名稱有錯就整次拒絕，一份都不送</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① 檢查標題、文字與名稱</text>
+    <path d="M564 190 L646 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 180 L646 190 L634 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="176" font-size="22" fill="#b45f1c" text-anchor="start">有錯</text>
+    <rect x="650" y="138" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="181.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">名稱打錯</text>
+    <text x="805" y="216.65" font-size="22" fill="#4a5d70" text-anchor="middle">整次拒絕（400）</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② 判斷要不要寄 Email</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="475.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">③ 逐一送聊天訊息</text>
+    <text x="310" y="513.2" font-size="24" fill="#4a5d70" text-anchor="middle">每份各自留下結果</text>
+    <path d="M310 545 L310 595" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 583 L310 595 L320 583" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="599" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="648.8" font-size="28" fill="#172b40" text-anchor="middle">④ 把所有結果一起回傳</text>
+  </g>
+</svg>

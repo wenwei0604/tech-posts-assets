@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="609" viewBox="0 0 1000 609" role="img" aria-labelledby="title description">
+  <title id="title">這次要不要寄 Email</title>
+  <desc id="description">這次沒有要求寄信就不寄，原因是沒有要求；有要求但所選目的地全部不允許也不寄；至少一個目的地允許時，嘗試寄一封共用的信。</desc>
+  <rect width="1000" height="609" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">這次要不要寄 Email</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">預設不寄，明確要求才寄</text>
+    <rect x="60" y="150" width="460" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="290" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">這次有要求寄信嗎？</text>
+    <path d="M524 190 L606 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M594 180 L606 190 L594 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="176" font-size="22" fill="#b45f1c" text-anchor="start">沒有</text>
+    <rect x="610" y="138" width="350" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="785" y="181.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">skip</text>
+    <text x="785" y="216.65" font-size="22" fill="#4a5d70" text-anchor="middle">沒有要求</text>
+    <path d="M290 236 L290 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 274 L290 286 L300 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="272" font-size="24" fill="#3d607d" text-anchor="start">有</text>
+    <rect x="60" y="290" width="460" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="290" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">所選目的地</text>
+    <text x="290" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">至少一個允許？</text>
+    <path d="M524 344.5 L606 344.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M594 334.5 L606 344.5 L594 354.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="330.5" font-size="22" fill="#b45f1c" text-anchor="start">沒有</text>
+    <rect x="610" y="292.5" width="350" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="785" y="336.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">skip</text>
+    <text x="785" y="371.15" font-size="22" fill="#4a5d70" text-anchor="middle">目的地不允許</text>
+    <path d="M290 405 L290 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 443 L290 455 L300 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="441" font-size="24" fill="#3d607d" text-anchor="start">有</text>
+    <rect x="60" y="459" width="460" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="290" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">嘗試寄一封</text>
+  </g>
+</svg>

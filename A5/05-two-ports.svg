@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title description">
+  <title id="title">同一個 registry，兩個入口</title>
+  <desc id="description">主機上的 Docker 經 localhost:5001 把映像 push 進 registry；節點在容器網路裡，經 registry 的 5000 埠下載同一份映像。</desc>
+  <rect width="1000" height="490" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">同一個 registry，兩個入口</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">主機從 5001 上傳，節點從 5000 下載</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">主機上傳</text>
+    <rect x="50" y="200" width="270" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="185" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">docker push</text>
+    <path d="M326 240 L399 240" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M387 230 L399 240 L387 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="405" y="200" width="280" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="545" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">localhost:5001</text>
+    <path d="M691 240 L764 240" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M752 230 L764 240 L752 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="770" y="200" width="180" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="860" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">registry</text>
+    <text x="50" y="350" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">節點下載</text>
+    <rect x="50" y="370" width="270" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="185" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">節點 containerd</text>
+    <path d="M326 410 L399 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M387 400 L399 410 L387 420" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="405" y="370" width="280" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="545" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">registry 的 5000</text>
+    <path d="M691 410 L764 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M752 400 L764 410 L752 420" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="770" y="370" width="180" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="860" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">registry</text>
+  </g>
+</svg>

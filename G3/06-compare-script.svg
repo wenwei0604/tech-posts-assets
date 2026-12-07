@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title description">
+  <title id="title">比較程式怎麼判斷</title>
+  <desc id="description">比較程式讀進新舊兩版的渲染結果，取出 StatefulSet 與 Service 的關鍵欄位逐一比較；相同印 SAME，不同印 CHANGED，CHANGED 要先查原因。</desc>
+  <rect width="1000" height="749" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">比較程式怎麼判斷</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">只比關鍵欄位，完整差異另外看</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">新舊兩版的渲染結果</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">取出關鍵欄位</text>
+    <text x="310" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">serviceName、selector、ports</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="459" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">逐欄比較</text>
+    <path d="M564 499 L646 499" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 489 L646 499 L634 509" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="485" font-size="22" fill="#b45f1c" text-anchor="start">不同</text>
+    <rect x="650" y="447" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="490.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">CHANGED</text>
+    <text x="805" y="525.65" font-size="22" fill="#4a5d70" text-anchor="middle">先查原因</text>
+    <path d="M310 545 L310 595" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 583 L310 595 L320 583" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="599" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="648.8" font-size="28" fill="#172b40" text-anchor="middle">SAME：繼續看下一項</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="807" viewBox="0 0 1000 807" role="img" aria-labelledby="title description">
+  <title id="title">Too many open files 其實是 inotify 用完</title>
+  <desc id="description">k3d、kind 這類用容器當節點的叢集，所有節點共用主機的 inotify 配額；Ubuntu 預設 max_user_instances 128、max_user_watches 8192，節點與 Pod 多了就會用完，要用 sysctl 調高並寫進設定檔永久生效。</desc>
+  <rect width="1000" height="807" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">Too many open files 其實是 inotify 用完</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">容器節點共用主機的同一份配額</text>
+    <rect x="180" y="150" width="640" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">節點與 Pod 變多</text>
+    <path d="M500 236 L500 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 274 L500 286 L510 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="290" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">共用主機的 inotify 配額</text>
+    <text x="500" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">預設 128 / 8192</text>
+    <path d="M500 405 L500 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 443 L500 455 L510 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="459" width="640" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="500" y="504.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">配額用完</text>
+    <text x="500" y="542.2" font-size="24" fill="#4a5d70" text-anchor="middle">隨機出現 Too many open files</text>
+    <path d="M500 574 L500 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 612 L500 624 L510 612" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="628" width="640" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="673.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">用 sysctl 調高</text>
+    <text x="500" y="711.2" font-size="24" fill="#4a5d70" text-anchor="middle">寫進 /etc/sysctl.d/ 永久生效</text>
+  </g>
+</svg>

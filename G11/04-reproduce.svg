@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-labelledby="title description">
+  <title id="title">同一份 chart，兩種環境</title>
+  <desc id="description">在加過 helm repo 的環境跑 dependency update，會產生 Chart.lock 與 tgz；換成獨立 HELM_CACHE_HOME 等設定的全新環境，即使 tgz 留著，dependency build 仍要求先把 repo 加進本機設定。</desc>
+  <rect width="1000" height="538" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">同一份 chart，兩種環境</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">tgz 和 Chart.lock 都在，也救不了</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">加過 repo 的環境</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">umbrella chart</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="334" font-size="22" fill="#3d607d" text-anchor="start">dependency update</text>
+    <rect x="50" y="370" width="430" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">產生 Chart.lock</text>
+    <text x="265" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">與 tgz</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">全新的環境</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">umbrella chart</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">tgz 也在</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="363" font-size="22" fill="#3d607d" text-anchor="start">dependency build</text>
+    <rect x="520" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">要求先 repo add</text>
+    <text x="735" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">停在這一步</text>
+    <path d="M500 150 L500 508" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>
