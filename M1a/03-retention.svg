@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="676" viewBox="0 0 1000 676" role="img" aria-labelledby="title description">
+  <title id="title">舊日誌要靠 compactor 才會被刪</title>
+  <desc id="description">retention_period 只設定保留時間；要開啟 compactor 的 retention_enabled 並指定 delete_request_store，compactor 才會實際刪除舊日誌。只設期限的話磁碟會一直長大。</desc>
+  <rect width="1000" height="676" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">舊日誌要靠 compactor 才會被刪</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">設定期限和執行清理是兩件事</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">retention_period: 24h</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">只是設定期限</text>
+    <path d="M564 204.5 L646 204.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 194.5 L646 204.5 L634 214.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="152.5" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="196.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">只設這一項？</text>
+    <text x="805" y="231.15" font-size="22" fill="#4a5d70" text-anchor="middle">磁碟一直長大</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="147" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.5" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">compactor 執行清理</text>
+    <text x="310" y="402.3" font-size="24" fill="#4a5d70" text-anchor="middle">retention_enabled: true</text>
+    <text x="310" y="440.1" font-size="24" fill="#4a5d70" text-anchor="middle">指定 delete_request_store</text>
+    <path d="M310 472 L310 522" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 510 L310 522 L320 510" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="526" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="575.8" font-size="28" fill="#172b40" text-anchor="middle">舊日誌被刪除</text>
+  </g>
+</svg>

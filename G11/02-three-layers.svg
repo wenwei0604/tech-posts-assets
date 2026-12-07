@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="667" viewBox="0 0 1000 667" role="img" aria-labelledby="title description">
+  <title id="title">umbrella、wrapper、上游 chart 三層</title>
+  <desc id="description">最外層 umbrella 用 file:// 依賴本地 wrapper，wrapper 在 charts/ 放上游 chart 的 tgz 並在 Chart.yaml 宣告 dependency；設定上游的 values 改寫在 operator-wrapper.operator 底下。</desc>
+  <rect width="1000" height="667" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">umbrella、wrapper、上游 chart 三層</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">values 路徑也跟著多一層</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">umbrella</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">最外層的父 chart</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="301" font-size="24" fill="#3d607d" text-anchor="start">file://</text>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">wrapper</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">只帶 tgz 的薄 chart</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="470" font-size="24" fill="#3d607d" text-anchor="start">宣告 dependency</text>
+    <rect x="60" y="488" width="500" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">上游 chart</text>
+    <text x="310" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">charts/operator-0.1.0.tgz</text>
+    <path d="M564 542.5 L646 542.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 532.5 L646 542.5 L634 552.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="473" width="310" height="139" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="805" y="516.5" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">values 路徑</text>
+    <text x="805" y="551.6" font-size="22" fill="#4a5d70" text-anchor="middle">operator-wrapper.</text>
+    <text x="805" y="586.7" font-size="22" fill="#4a5d70" text-anchor="middle">operator.…</text>
+  </g>
+</svg>

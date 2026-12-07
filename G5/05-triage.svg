@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="920" viewBox="0 0 1000 920" role="img" aria-labelledby="title description">
+  <title id="title">看到錯誤時，依序問四個問題</title>
+  <desc id="description">依序檢查：名稱找得到嗎、連得上嗎、憑證名稱對嗎、簽發者受信任嗎；任一題答否就處理對應項目，不急著重新申請憑證。</desc>
+  <rect width="1000" height="920" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">看到錯誤時，依序問四個問題</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">答「否」就停下來處理那一項</text>
+    <rect x="80" y="140" width="460" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">找得到服務名稱嗎？</text>
+    <path d="M540 190 L636 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 180 L636 190 L624 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="176" font-size="24" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="640" y="150" width="320" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="199.1" font-size="26" fill="#172b40" text-anchor="middle">查裝置的名稱解析</text>
+    <path d="M310 244 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="272" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="80" y="290" width="460" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="349.8" font-size="28" fill="#172b40" text-anchor="middle">連得上服務嗎？</text>
+    <path d="M540 340 L636 340" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 330 L636 340 L624 350" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="326" font-size="24" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="640" y="300" width="320" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="349.1" font-size="26" fill="#172b40" text-anchor="middle">查網路路徑與服務</text>
+    <path d="M310 394 L310 436" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 424 L310 436 L320 424" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="422" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="80" y="440" width="460" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="499.8" font-size="28" fill="#172b40" text-anchor="middle">憑證名稱符合網址嗎？</text>
+    <path d="M540 490 L636 490" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 480 L636 490 L624 500" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="476" font-size="24" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="640" y="450" width="320" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="499.1" font-size="26" fill="#172b40" text-anchor="middle">查網址與入口的 SAN</text>
+    <path d="M310 544 L310 586" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 574 L310 586 L320 574" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="572" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="80" y="590" width="460" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="649.8" font-size="28" fill="#172b40" text-anchor="middle">簽發者受信任嗎？</text>
+    <path d="M540 640 L636 640" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 630 L636 640 L624 650" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="626" font-size="24" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="640" y="600" width="320" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="649.1" font-size="26" fill="#172b40" text-anchor="middle">是否還在用 staging</text>
+    <path d="M310 694 L310 736" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 724 L310 736 L320 724" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="722" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="80" y="740" width="460" height="100" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="781.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">還看到舊憑證？</text>
+    <text x="310" y="816.65" font-size="22" fill="#4a5d70" text-anchor="middle">查入口實際提供哪一張</text>
+  </g>
+</svg>

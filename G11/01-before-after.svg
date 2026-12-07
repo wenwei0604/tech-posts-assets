@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="708" viewBox="0 0 1000 708" role="img" aria-labelledby="title description">
+  <title id="title">新的上游 chart 該怎麼接進 umbrella</title>
+  <desc id="description">直接依賴新的上游 repo 時，乾淨的渲染環境沒加過這個 repo，dependency build 會停住，所有 Application 一起壞；改成依賴 file:// 的本地 wrapper，由 wrapper 帶著已保存的 tgz，外層就不需要新的遠端來源。</desc>
+  <rect width="1000" height="708" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">新的上游 chart 該怎麼接進 umbrella</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">差別在外層要不要認得新的 repo</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">直接依賴上游</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">umbrella chart</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="334" font-size="22" fill="#3d607d" text-anchor="start">repo: https://…</text>
+    <rect x="50" y="370" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">新的上游 repo</text>
+    <text x="265" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">環境清單裡沒有</text>
+    <path d="M265 485 L265 565" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 553 L265 565 L275 553" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="533" font-size="22" fill="#3d607d" text-anchor="start">dependency build</text>
+    <rect x="50" y="569" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="614.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">停在 repo 檢查</text>
+    <text x="265" y="652.2" font-size="24" fill="#4a5d70" text-anchor="middle">全部 Application 壞掉</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">經過本地 wrapper</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">umbrella chart</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="334" font-size="22" fill="#3d607d" text-anchor="start">repo: file://…</text>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">本地 wrapper chart</text>
+    <path d="M735 456 L735 536" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 524 L735 536 L745 524" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="504" font-size="22" fill="#3d607d" text-anchor="start">帶著已保存的 tgz</text>
+    <rect x="520" y="540" width="430" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="585.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">上游 chart 的 tgz</text>
+    <text x="735" y="623.2" font-size="24" fill="#4a5d70" text-anchor="middle">已 commit 進 Git</text>
+    <path d="M500 150 L500 678" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

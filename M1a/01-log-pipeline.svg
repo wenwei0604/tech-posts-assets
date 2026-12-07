@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="349" viewBox="0 0 1000 349" role="img" aria-labelledby="title description">
+  <title id="title">一行日誌從 Pod 到查詢</title>
+  <desc id="description">api 容器印出日誌，Alloy 找到 Pod、加上 namespace 與 container 標籤後送進 Loki，Loki 保存並讓使用者用 LogQL 依標籤查詢。</desc>
+  <rect width="1000" height="349" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一行日誌從 Pod 到查詢</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Alloy 負責送，Loki 負責存與查</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">日誌的路徑</text>
+    <rect x="50" y="200" width="190" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="145" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">api 容器</text>
+    <text x="145" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">印出日誌</text>
+    <path d="M246 254.5 L267.333 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255.333 244.5 L267.333 254.5 L255.333 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="273.333" y="200" width="230" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="388.333" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">Alloy</text>
+    <text x="388.333" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">找 Pod、加標籤</text>
+    <path d="M509.333 254.5 L530.667 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M518.667 244.5 L530.667 254.5 L518.667 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="536.667" y="200" width="190" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="631.667" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">Loki</text>
+    <text x="631.667" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">保存</text>
+    <path d="M732.667 254.5 L754 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M742 244.5 L754 254.5 L742 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="760" y="200" width="190" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="855" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">LogQL</text>
+    <text x="855" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">依標籤查詢</text>
+  </g>
+</svg>

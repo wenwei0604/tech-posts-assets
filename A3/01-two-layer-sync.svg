@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="667" viewBox="0 0 1000 667" role="img" aria-labelledby="title description">
+  <title id="title">App of Apps 的兩層同步</title>
+  <desc id="description">root 讀 Git 的 apps 目錄建立子 Application，這是第一層；子 Application 再讀自己的來源部署 Pod 與 Service，這是第二層。子 App 的設定要等 root 同步才會更新。</desc>
+  <rect width="1000" height="667" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">App of Apps 的兩層同步</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">兩層各自顯示同步狀態</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Git 的 apps/ 目錄</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">apps/guestbook.yaml</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="301" font-size="24" fill="#3d607d" text-anchor="start">第一層：root 同步</text>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">子 Application</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">guestbook</text>
+    <path d="M564 373.5 L646 373.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 363.5 L646 373.5 L634 383.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="359.5" font-size="22" fill="#b45f1c" text-anchor="start">注意</text>
+    <rect x="650" y="304" width="310" height="139" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="347.5" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">子 App 的設定</text>
+    <text x="805" y="382.6" font-size="22" fill="#4a5d70" text-anchor="middle">要等 root 同步</text>
+    <text x="805" y="417.7" font-size="22" fill="#4a5d70" text-anchor="middle">才會更新</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="470" font-size="24" fill="#3d607d" text-anchor="start">第二層：guestbook 同步</text>
+    <rect x="60" y="488" width="500" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">實際的資源</text>
+    <text x="310" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">Pod、Service 等</text>
+  </g>
+</svg>

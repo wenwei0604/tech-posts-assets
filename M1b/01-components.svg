@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="437" viewBox="0 0 1000 437" role="img" aria-labelledby="title description">
+  <title id="title">監控工具各自負責哪一段</title>
+  <desc id="description">kube-state-metrics 提供 Pod 狀態、node-exporter 提供節點數據，Prometheus 依 ServiceMonitor 定期抓取並保存，Grafana 再把結果畫成圖。</desc>
+  <rect width="1000" height="437" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">監控工具各自負責哪一段</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">ServiceMonitor 告訴 Prometheus 去哪裡抓</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">數據的路徑</text>
+    <rect x="50" y="200" width="320" height="147" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="210" y="247.5" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">kube-state-metrics</text>
+    <text x="210" y="282.6" font-size="22" fill="#4a5d70" text-anchor="middle">node-exporter</text>
+    <text x="210" y="317.7" font-size="22" fill="#4a5d70" text-anchor="middle">提供數字</text>
+    <path d="M376 273.5 L429 273.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M417 263.5 L429 273.5 L417 283.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="402.5" y="259.5" font-size="22" fill="#3d607d" text-anchor="middle">抓取</text>
+    <rect x="435" y="200" width="250" height="147" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="560" y="265.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">Prometheus</text>
+    <text x="560" y="300.15" font-size="22" fill="#4a5d70" text-anchor="middle">定期抓取並保存</text>
+    <path d="M691 273.5 L744 273.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M732 263.5 L744 273.5 L732 283.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="750" y="200" width="200" height="147" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="850" y="265.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">Grafana</text>
+    <text x="850" y="300.15" font-size="22" fill="#4a5d70" text-anchor="middle">畫成圖</text>
+    <text x="500" y="389" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">Targets 顯示 UP 只代表抓得到，不代表程式功能正常</text>
+  </g>
+</svg>

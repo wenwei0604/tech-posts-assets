@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="710" viewBox="0 0 1000 710" role="img" aria-labelledby="title description">
+  <title id="title">三個文字通道各管一件事</title>
+  <desc id="description">prompt 從 stdin 進入 CLI；stdout 的 JSON 取出 result 後回給客戶端；stderr 的診斷訊息只留在伺服器日誌，不回給呼叫端。</desc>
+  <rect width="1000" height="710" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">三個文字通道各管一件事</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">只有 stdout 的 result 會變成答案</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">stdin：送進 prompt</text>
+    <rect x="50" y="200" width="300" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="200" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">HTTP 請求的文字</text>
+    <path d="M356 240 L744 240" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M732 230 L744 240 L732 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="550" y="226" font-size="22" fill="#3d607d" text-anchor="middle">寫入</text>
+    <rect x="750" y="200" width="200" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="850" y="249.1" font-size="26" fill="#172b40" text-anchor="middle">CLI</text>
+    <text x="50" y="350" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">stdout：拿回答案</text>
+    <rect x="50" y="370" width="200" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="150" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">CLI</text>
+    <path d="M256 410 L364 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M352 400 L364 410 L352 420" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="310" y="396" font-size="22" fill="#3d607d" text-anchor="middle">解析</text>
+    <rect x="370" y="370" width="260" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">JSON 的 result</text>
+    <path d="M636 410 L744 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M732 400 L744 410 L732 420" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="690" y="396" font-size="22" fill="#3d607d" text-anchor="middle">回傳</text>
+    <rect x="750" y="370" width="200" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="850" y="419.1" font-size="26" fill="#172b40" text-anchor="middle">客戶端</text>
+    <text x="50" y="520" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">stderr：診斷訊息</text>
+    <rect x="50" y="540" width="200" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="150" y="589.1" font-size="26" fill="#172b40" text-anchor="middle">CLI</text>
+    <path d="M256 580 L684 580" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M672 570 L684 580 L672 590" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="470" y="566" font-size="22" fill="#3d607d" text-anchor="middle">只記錄</text>
+    <rect x="690" y="540" width="260" height="80" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="820" y="589.1" font-size="26" fill="#172b40" text-anchor="middle">伺服器日誌</text>
+    <text x="500" y="662" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">不回給呼叫端，避免洩漏本機路徑</text>
+  </g>
+</svg>

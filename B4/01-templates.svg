@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="747" viewBox="0 0 1000 747" role="img" aria-labelledby="title description">
+  <title id="title">相似的日誌歸成同一個樣板</title>
+  <desc id="description">連線失敗重試第 2 次與第 3 次只差數字，歸成同一個樣板；磁碟配額不足是新的樣板，只有新樣板第一次出現時才通知。</desc>
+  <rect width="1000" height="747" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">相似的日誌歸成同一個樣板</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">把會變的部分拿掉，留下固定句型</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">第 1 行</text>
+    <rect x="50" y="200" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="263.6" font-size="26" fill="#172b40" text-anchor="middle">連線失敗，重試第 2 次</text>
+    <path d="M436 254.5 L564 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M552 244.5 L564 254.5 L552 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="240.5" font-size="22" fill="#3d607d" text-anchor="middle">歸類</text>
+    <rect x="570" y="200" width="380" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="760" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">樣板：連線失敗，</text>
+    <text x="760" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">重試第 &lt;NUM&gt; 次</text>
+    <text x="50" y="379" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">第 2 行</text>
+    <rect x="50" y="399" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="462.6" font-size="26" fill="#172b40" text-anchor="middle">連線失敗，重試第 3 次</text>
+    <path d="M436 453.5 L564 453.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M552 443.5 L564 453.5 L552 463.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="439.5" font-size="22" fill="#3d607d" text-anchor="middle">歸類</text>
+    <rect x="570" y="399" width="380" height="109" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="760" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">同一個樣板</text>
+    <text x="760" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">不通知</text>
+    <text x="50" y="578" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">第 3 行</text>
+    <rect x="50" y="598" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="661.6" font-size="26" fill="#172b40" text-anchor="middle">磁碟配額不足</text>
+    <path d="M436 652.5 L564 652.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M552 642.5 L564 652.5 L552 662.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="500" y="638.5" font-size="22" fill="#3d607d" text-anchor="middle">歸類</text>
+    <rect x="570" y="598" width="380" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="760" y="644.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">新樣板</text>
+    <text x="760" y="679.15" font-size="22" fill="#4a5d70" text-anchor="middle">第一次出現，通知</text>
+  </g>
+</svg>

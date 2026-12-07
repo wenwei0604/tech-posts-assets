@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="609" viewBox="0 0 1000 609" role="img" aria-labelledby="title description">
+  <title id="title">mirror 讓 Manifest 不用改</title>
+  <desc id="description">Manifest 寫 myorg/app:0.1.0，等於 docker.io/myorg/app；mirror 讓節點先去本機 registry 找，找到就從本機下載，找不到會回退到 Docker Hub 拉同名映像。</desc>
+  <rect width="1000" height="609" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">mirror 讓 Manifest 不用改</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">先問本機 registry，找不到才回退</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Manifest 寫 myorg/app:0.1.0</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">等於 docker.io/myorg/app</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="368.8" font-size="28" fill="#172b40" text-anchor="middle">mirror：先問本機 registry</text>
+    <path d="M564 359 L646 359" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 349 L646 359 L634 369" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="345" font-size="22" fill="#b45f1c" text-anchor="start">找不到</text>
+    <rect x="650" y="289.5" width="310" height="139" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="333" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">回退 Docker Hub</text>
+    <text x="805" y="368.1" font-size="22" fill="#4a5d70" text-anchor="middle">拉同名映像</text>
+    <text x="805" y="403.2" font-size="22" fill="#4a5d70" text-anchor="middle">命名空間要是自己的</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="441" font-size="24" fill="#3d607d" text-anchor="start">找到</text>
+    <rect x="60" y="459" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">從本機 registry 下載</text>
+  </g>
+</svg>

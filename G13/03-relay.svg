@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="679" viewBox="0 0 1000 679" role="img" aria-labelledby="title description">
+  <title id="title">交棒時把數字一起傳過去</title>
+  <desc id="description">角色後端看不到 Hermes 的聊天歷史；上一棒的數字被改寫成一句「請查這個問題」時，下一棒只能給一般建議；固定交棒格式，把數字、條件與不確定性一起傳，下一棒才能接著查。</desc>
+  <rect width="1000" height="679" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">交棒時把數字一起傳過去</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">每次呼叫角色都是新對話</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只傳一句話</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">上一棒回報數字</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="334" font-size="22" fill="#3d607d" text-anchor="start">回到 Hermes</text>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">Hermes 改寫摘要</text>
+    <path d="M265 456 L265 536" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 524 L265 536 L275 524" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="504" font-size="22" fill="#3d607d" text-anchor="start">「請查這個問題」</text>
+    <rect x="50" y="540" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="585.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">下一棒只能</text>
+    <text x="265" y="623.2" font-size="24" fill="#4a5d70" text-anchor="middle">回答一般建議</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">固定交棒格式</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">上一棒回報數字</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="334" font-size="22" fill="#3d607d" text-anchor="start">回到 Hermes</text>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">Hermes 照格式組材料</text>
+    <path d="M735 456 L735 536" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 524 L735 536 L745 524" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="504" font-size="22" fill="#3d607d" text-anchor="start">數字、條件、不確定性</text>
+    <rect x="520" y="540" width="430" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="585.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">下一棒</text>
+    <text x="735" y="623.2" font-size="24" fill="#4a5d70" text-anchor="middle">接著往下查</text>
+    <path d="M500 150 L500 649" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

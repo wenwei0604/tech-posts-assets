@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="679" viewBox="0 0 1000 679" role="img" aria-labelledby="title description">
+  <title id="title">只換聊天入口，角色後端留下</title>
+  <desc id="description">Telegram 收訊息、回覆與對話 session 交給 Hermes，主題提示與聊天指令改寫成 Hermes 的設定與 Skill；角色設定與選模型、換備援的規則留在既有的後端與路由服務。</desc>
+  <rect width="1000" height="679" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">只換聊天入口，角色後端留下</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">先切邊界，再決定什麼要搬</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">交給 Hermes</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">Telegram 收發訊息</text>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">依主題分開 session</text>
+    <rect x="50" y="540" width="430" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="265" y="585.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">主題提示、聊天指令</text>
+    <text x="265" y="623.2" font-size="24" fill="#4a5d70" text-anchor="middle">改寫成 Skill</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">留在既有後端</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">各角色的設定與工具</text>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">角色選哪個模型</text>
+    <rect x="520" y="540" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="589.8" font-size="28" fill="#172b40" text-anchor="middle">失敗後換備援的規則</text>
+    <path d="M500 150 L500 649" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

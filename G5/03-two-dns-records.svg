@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title description">
+  <title id="title">兩筆用途不同的 DNS 記錄</title>
+  <desc id="description">裝置查 app.example.com 的 A 記錄找到內網服務；CA 查 _acme-challenge.app.example.com 的 TXT 記錄驗證控制權，這筆要放在公開 DNS。</desc>
+  <rect width="1000" height="640" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">兩筆用途不同的 DNS 記錄</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">一筆給裝置找服務，一筆給 CA 驗證</text>
+    <text x="40" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">給裝置找服務</text>
+    <rect x="40" y="200" width="220" height="110" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="150" y="245.9" font-size="28" fill="#172b40" text-anchor="middle">開網頁的</text>
+    <text x="150" y="283.7" font-size="28" fill="#172b40" text-anchor="middle">裝置</text>
+    <path d="M260 255 L316 255" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M304 245 L316 255 L304 265" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="320" y="200" width="440" height="110" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="540" y="246.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">A 記錄</text>
+    <text x="540" y="281.65" font-size="22" fill="#4a5d70" text-anchor="middle">app.example.com</text>
+    <path d="M760 255 L796 255" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M784 245 L796 255 L784 265" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="800" y="200" width="160" height="110" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="880" y="245.9" font-size="28" fill="#172b40" text-anchor="middle">內網</text>
+    <text x="880" y="283.7" font-size="28" fill="#172b40" text-anchor="middle">服務</text>
+    <path d="M40 360 L960 360" stroke="#c3ccd6" stroke-width="2"/>
+    <text x="40" y="420" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">給 CA 驗證控制權</text>
+    <rect x="40" y="440" width="220" height="110" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="150" y="485.9" font-size="28" fill="#172b40" text-anchor="middle">憑證機構</text>
+    <text x="150" y="523.7" font-size="28" fill="#172b40" text-anchor="middle">（CA）</text>
+    <path d="M260 495 L316 495" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M304 485 L316 495 L304 505" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="320" y="440" width="640" height="110" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="640" y="486.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">TXT 記錄</text>
+    <text x="640" y="521.65" font-size="22" fill="#4a5d70" text-anchor="middle">_acme-challenge.app.example.com</text>
+    <text x="640" y="600" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">必須能從公開 DNS 查到</text>
+  </g>
+</svg>

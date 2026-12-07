@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1005" viewBox="0 0 1000 1005" role="img" aria-labelledby="title description">
+  <title id="title">先渲染比較，再碰叢集</title>
+  <desc id="description">先用相同的 release、namespace 與 values 渲染新舊兩版 chart，比較 StatefulSet、PVC 範本與 Service 的關鍵欄位，再看完整差異；之後才到測試環境驗證，部署後確認新舊日誌都查得到。</desc>
+  <rect width="1000" height="1005" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">先渲染比較，再碰叢集</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">前三步只產生 YAML，不會動到叢集</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">① 固定輸入</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">相同 values，只換 chart</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">② 比較關鍵欄位</text>
+    <text x="310" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">serviceName、selector、PVC 範本</text>
+    <path d="M564 373.5 L646 373.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 363.5 L646 373.5 L634 383.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="359.5" font-size="22" fill="#b45f1c" text-anchor="start">有差異</text>
+    <rect x="650" y="321.5" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="365.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">CHANGED</text>
+    <text x="805" y="400.15" font-size="22" fill="#4a5d70" text-anchor="middle">先查原因再往下</text>
+    <path d="M310 434 L310 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 472 L310 484 L320 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="488" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">③ 看完整差異</text>
+    <text x="310" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">找出程式沒列到的改名</text>
+    <path d="M564 542.5 L646 542.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 532.5 L646 542.5 L634 552.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="528.5" font-size="22" fill="#b45f1c" text-anchor="start">這次</text>
+    <rect x="650" y="490.5" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="534.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">memberlist Service</text>
+    <text x="805" y="569.15" font-size="22" fill="#4a5d70" text-anchor="middle">ServiceAccount 改名</text>
+    <path d="M310 603 L310 653" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/><path d="M300 641 L310 653 L320 641" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="324" y="639" font-size="24" fill="#3d607d" text-anchor="start">要碰叢集</text>
+    <rect x="60" y="657" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="702.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">④ 測試環境驗證</text>
+    <text x="310" y="740.2" font-size="24" fill="#4a5d70" text-anchor="middle">更新能套用、舊資料能讀</text>
+    <path d="M310 772 L310 822" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 810 L310 822 L320 810" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="826" width="500" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="871.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">⑤ 部署後確認</text>
+    <text x="310" y="909.2" font-size="24" fill="#4a5d70" text-anchor="middle">新日誌寫入、舊日誌查得到</text>
+  </g>
+</svg>

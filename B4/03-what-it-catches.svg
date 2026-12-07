@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-labelledby="title description">
+  <title id="title">這個做法會通知什麼</title>
+  <desc id="description">第一次出現的樣板會通知，但新類型不一定嚴重；已知錯誤突然暴增、持續很久的老問題都不會通知，需要另外的判斷補上。</desc>
+  <rect width="1000" height="548" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">這個做法會通知什麼</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">通知量跟新問題的種類數成正比</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">會通知</text>
+    <rect x="50" y="200" width="900" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">第一次出現的樣板</text>
+    <text x="500" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">但不一定嚴重</text>
+    <text x="50" y="379" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">不會通知</text>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">已知錯誤</text>
+    <text x="265" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">突然暴增</text>
+    <rect x="520" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">持續很久的</text>
+    <text x="735" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">老問題</text>
+  </g>
+</svg>

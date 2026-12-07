@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="791" viewBox="0 0 1000 791" role="img" aria-labelledby="title description">
+  <title id="title">三個坑：後果、原因、怎麼處理</title>
+  <desc id="description">另裝 provisioner 會 CrashLoopBackOff，改內建設定；PV 資料隨容器消失，掛主機資料夾；重啟 Docker 後叢集沒起來，執行 k3d cluster start。</desc>
+  <rect width="1000" height="791" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">三個坑：後果、原因、怎麼處理</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">先看後果，再往右找處理方式</text>
+    <text x="185" y="180" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">後果</text>
+    <text x="500" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">原因</text>
+    <text x="815" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">怎麼處理</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">坑 1</text>
+    <rect x="50" y="244" width="270" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="185" y="290.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">provisioner</text>
+    <text x="185" y="325.15" font-size="22" fill="#4a5d70" text-anchor="middle">CrashLoopBackOff</text>
+    <path d="M326 298.5 L359 298.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M347 288.5 L359 298.5 L347 308.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="365" y="244" width="270" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="290.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">和內建那套</text>
+    <text x="500" y="325.15" font-size="22" fill="#4a5d70" text-anchor="middle">權限同名</text>
+    <path d="M641 298.5 L674 298.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M662 288.5 L674 298.5 L662 308.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="680" y="244" width="270" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="815" y="290.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">改內建那套</text>
+    <text x="815" y="325.15" font-size="22" fill="#4a5d70" text-anchor="middle">的 ConfigMap</text>
+    <text x="50" y="423" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">坑 2</text>
+    <rect x="50" y="443" width="270" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="185" y="489.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">重建後</text>
+    <text x="185" y="524.15" font-size="22" fill="#4a5d70" text-anchor="middle">PV 資料不見</text>
+    <path d="M326 497.5 L359 497.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M347 487.5 L359 497.5 L347 507.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="365" y="443" width="270" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="489.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">資料寫在</text>
+    <text x="500" y="524.15" font-size="22" fill="#4a5d70" text-anchor="middle">節點容器裡</text>
+    <path d="M641 497.5 L674 497.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M662 487.5 L674 497.5 L662 507.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="680" y="443" width="270" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="815" y="489.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">掛主機資料夾</text>
+    <text x="815" y="524.15" font-size="22" fill="#4a5d70" text-anchor="middle">並改路徑</text>
+    <text x="50" y="622" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">坑 3</text>
+    <rect x="50" y="642" width="270" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="185" y="688.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">重啟 Docker 後</text>
+    <text x="185" y="723.15" font-size="22" fill="#4a5d70" text-anchor="middle">kubectl 連不上</text>
+    <path d="M326 696.5 L359 696.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M347 686.5 L359 696.5 L347 706.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="365" y="642" width="270" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="688.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">節點容器沒有</text>
+    <text x="500" y="723.15" font-size="22" fill="#4a5d70" text-anchor="middle">自動恢復</text>
+    <path d="M641 696.5 L674 696.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M662 686.5 L674 696.5 L662 706.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="680" y="642" width="270" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="815" y="688.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">k3d cluster</text>
+    <text x="815" y="723.15" font-size="22" fill="#4a5d70" text-anchor="middle">start &lt;名稱&gt;</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title description">
+  <title id="title">這則告警要不要診斷</title>
+  <desc id="description">只有 firing 才診斷；同一個 fingerprint 4 小時內診斷過就略過；每次請求最多診斷 3 條。不符合的告警只送原始通知。</desc>
+  <rect width="1000" height="749" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">這則告警要不要診斷</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">去重防重複，上限限制單次的量</text>
+    <rect x="60" y="150" width="460" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="290" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">狀態是 firing？</text>
+    <path d="M524 190 L606 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M594 180 L606 190 L594 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="176" font-size="22" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="610" y="150" width="350" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="785" y="199.1" font-size="26" fill="#172b40" text-anchor="middle">只送原始通知</text>
+    <path d="M290 236 L290 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 274 L290 286 L300 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="272" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="60" y="290" width="460" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="290" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">4 小時內沒診斷過</text>
+    <text x="290" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">這個 fingerprint？</text>
+    <path d="M524 344.5 L606 344.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M594 334.5 L606 344.5 L594 354.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="330.5" font-size="22" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="610" y="304.5" width="350" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="785" y="353.6" font-size="26" fill="#172b40" text-anchor="middle">略過診斷</text>
+    <path d="M290 405 L290 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 443 L290 455 L300 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="441" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="60" y="459" width="460" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="290" y="508.8" font-size="28" fill="#172b40" text-anchor="middle">這次還沒滿 3 條？</text>
+    <path d="M524 499 L606 499" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M594 489 L606 499 L594 509" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="534" y="485" font-size="22" fill="#b45f1c" text-anchor="start">否</text>
+    <rect x="610" y="459" width="350" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="785" y="508.1" font-size="26" fill="#172b40" text-anchor="middle">只送原始告警</text>
+    <path d="M290 545 L290 595" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M280 583 L290 595 L300 583" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="581" font-size="24" fill="#3d607d" text-anchor="start">是</text>
+    <rect x="60" y="599" width="460" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="290" y="648.8" font-size="28" fill="#172b40" text-anchor="middle">撈日誌並問 LLM</text>
+  </g>
+</svg>

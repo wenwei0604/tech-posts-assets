@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="783" viewBox="0 0 1000 783" role="img" aria-labelledby="title description">
+  <title id="title">一個 chart 裡有三個容器</title>
+  <desc id="description">資料庫主容器改成 bitnamilegacy 後，metrics exporter 與權限初始化容器仍指向 bitnami；三個都補上設定後，渲染結果才全部來自 bitnamilegacy。</desc>
+  <rect width="1000" height="783" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一個 chart 裡有三個容器</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">只改主映像，另外兩個還指向舊來源</text>
+    <text x="260" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">只改主映像</text>
+    <text x="740" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">補齊設定後</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">PostgreSQL 主容器</text>
+    <rect x="50" y="244" width="420" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="260" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">bitnamilegacy/postgresql</text>
+    <rect x="530" y="244" width="420" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="740" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">bitnamilegacy/postgresql</text>
+    <text x="50" y="394" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">metrics exporter</text>
+    <rect x="50" y="414" width="420" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="260" y="477.6" font-size="26" fill="#172b40" text-anchor="middle">bitnami/postgres-exporter</text>
+    <rect x="530" y="414" width="420" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="740" y="460.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">bitnamilegacy/</text>
+    <text x="740" y="495.15" font-size="22" fill="#4a5d70" text-anchor="middle">postgres-exporter</text>
+    <text x="50" y="593" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">權限初始化（init container）</text>
+    <rect x="50" y="613" width="420" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="260" y="662.1" font-size="26" fill="#172b40" text-anchor="middle">bitnami/os-shell</text>
+    <rect x="530" y="613" width="420" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="740" y="662.1" font-size="26" fill="#172b40" text-anchor="middle">bitnamilegacy/os-shell</text>
+    <text x="500" y="735" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">用 helm template 的結果確認，不只看 values</text>
+  </g>
+</svg>

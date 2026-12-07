@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="778" viewBox="0 0 1000 778" role="img" aria-labelledby="title description">
+  <title id="title">PVC 建立後，資料夾怎麼產生</title>
+  <desc id="description">建立 PVC 後，k3s 內建的 local-path-provisioner 依 ConfigMap 的 nodePathMap 決定路徑，在主機掛進來的資料夾建立 PV 目錄；另外安裝一套會因同名權限被 k3s 改回而失敗。</desc>
+  <rect width="1000" height="778" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">PVC 建立後，資料夾怎麼產生</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">改的是內建那套的設定，不是另外裝一套</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">建立 PVC</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="335.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">k3s 內建的</text>
+    <text x="310" y="373.2" font-size="24" fill="#4a5d70" text-anchor="middle">local-path-provisioner</text>
+    <path d="M564 344.5 L646 344.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 334.5 L646 344.5 L634 354.5" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="330.5" font-size="22" fill="#b45f1c" text-anchor="start">不要</text>
+    <rect x="650" y="275" width="310" height="139" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="318.5" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">另外裝一套？</text>
+    <text x="805" y="353.6" font-size="22" fill="#4a5d70" text-anchor="middle">同名權限被 k3s 改回</text>
+    <text x="805" y="388.7" font-size="22" fill="#4a5d70" text-anchor="middle">會 CrashLoopBackOff</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="459" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="504.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">讀 ConfigMap 的 nodePathMap</text>
+    <text x="310" y="542.2" font-size="24" fill="#4a5d70" text-anchor="middle">路徑改成 /srv/k3s-storage</text>
+    <path d="M310 574 L310 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 612 L310 624 L320 612" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="628" width="500" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="677.8" font-size="28" fill="#172b40" text-anchor="middle">在主機資料夾建立 PV 目錄</text>
+  </g>
+</svg>

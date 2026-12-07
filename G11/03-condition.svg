@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="797" viewBox="0 0 1000 797" role="img" aria-labelledby="title description">
+  <title id="title">wrapper 沒宣告 dependency，condition 會失效</title>
+  <desc id="description">wrapper 只把 tgz 丟進 charts/ 而沒宣告 dependency 時，Helm 不處理子 chart 的 condition，sidecar.enabled: false 被忽略，渲染出 operator-main 與 sidecar-extra；有宣告時只剩 operator-main。</desc>
+  <rect width="1000" height="797" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">wrapper 沒宣告 dependency，condition 會失效</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">同一個 tgz、同一份 values</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只把 tgz 丟進去</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">values 設</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">sidecar.enabled: false</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Helm 不處理</text>
+    <text x="265" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">內部的 condition</text>
+    <path d="M265 514 L265 594" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 582 L265 594 L275 582" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="598" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="643.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">operator-main</text>
+    <text x="265" y="681.2" font-size="24" fill="#4a5d70" text-anchor="middle">sidecar-extra</text>
+    <text x="265" y="753" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">不報錯，默默多裝</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">在 Chart.yaml 宣告</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">values 設</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">sidecar.enabled: false</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="448.8" font-size="28" fill="#172b40" text-anchor="middle">condition 生效</text>
+    <path d="M735 485 L735 565" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 553 L735 565 L745 553" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="569" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="618.8" font-size="28" fill="#172b40" text-anchor="middle">只有 operator-main</text>
+    <text x="735" y="695" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">符合預期</text>
+    <path d="M500 150 L500 767" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

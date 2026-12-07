@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="739" viewBox="0 0 1000 739" role="img" aria-labelledby="title description">
+  <title id="title">告警從兩條路，變成一條路</title>
+  <desc id="description">預設路徑由 Prometheus 評估規則再交給 Alertmanager 發通知，日誌告警要另外設定 Loki ruler；改成只用 Grafana 後，規則可查 Prometheus 與 Loki，通知策略與聯絡點都在同一處。</desc>
+  <rect width="1000" height="739" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">告警從兩條路，變成一條路</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">指標與日誌用同一套規則與通知設定</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">預設</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">Prometheus 評估規則</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="370" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Alertmanager</text>
+    <text x="265" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">分組、路由</text>
+    <path d="M265 485 L265 565" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 553 L265 565 L275 553" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="569" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="618.8" font-size="28" fill="#172b40" text-anchor="middle">發出通知</text>
+    <text x="265" y="695" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">日誌告警要另外設定</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只用 Grafana</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Grafana 規則</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">查 Prometheus 與 Loki</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="448.8" font-size="28" fill="#172b40" text-anchor="middle">通知策略</text>
+    <path d="M735 485 L735 565" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 553 L735 565 L745 553" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="569" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="618.8" font-size="28" fill="#172b40" text-anchor="middle">聯絡點發出通知</text>
+    <text x="735" y="695" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">都寫在 Helm values</text>
+    <path d="M500 150 L500 709" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

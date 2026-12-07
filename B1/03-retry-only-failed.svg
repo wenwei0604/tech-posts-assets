@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-labelledby="title description">
+  <title id="title">部分失敗時，只補送失敗的那份</title>
+  <desc id="description">把原請求整包重送，A 與信箱會各多收一份；只補送 B 並關閉加寄 Email，只有 B 再試一次。</desc>
+  <rect width="1000" height="538" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">部分失敗時，只補送失敗的那份</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">整包重送會讓成功的人多收一份</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">整包重送</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">A、B、Email</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">全部再送一次</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">A 與信箱</text>
+    <text x="265" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">各多收一份</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">只補送 B</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">deliver 只帶 secondary</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">email=False</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="448.8" font-size="28" fill="#172b40" text-anchor="middle">只有 B 再試一次</text>
+    <path d="M500 150 L500 508" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

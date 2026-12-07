@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="569" viewBox="0 0 1000 569" role="img" aria-labelledby="title description">
+  <title id="title">PV 的檔案實際寫在哪裡</title>
+  <desc id="description">預設情況下 Pod 的資料寫在節點容器裡，刪掉容器就消失；掛上主機資料夾並調整 provisioner 後，資料寫到主機上，重建節點容器仍在。</desc>
+  <rect width="1000" height="569" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">PV 的檔案實際寫在哪裡</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">有 PVC 不代表資料留得住</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">預設</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">Pod 寫入資料</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="334" font-size="22" fill="#3d607d" text-anchor="start">寫到</text>
+    <rect x="50" y="370" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">節點容器裡</text>
+    <text x="265" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">/var/lib/rancher/k3s/storage</text>
+    <text x="265" y="525" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">刪掉節點容器，資料跟著消失</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">改設定後</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">Pod 寫入資料</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="334" font-size="22" fill="#3d607d" text-anchor="start">經掛載寫到</text>
+    <rect x="520" y="370" width="430" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">主機上的資料夾</text>
+    <text x="735" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">/srv/k3s-storage</text>
+    <text x="735" y="525" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">重建節點容器，資料還在</text>
+    <path d="M500 150 L500 539" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>
