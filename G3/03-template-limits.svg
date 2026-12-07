@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title description">
+  <title id="title">模板比較看得到與看不到的</title>
+  <desc id="description">渲染比較看得到資源名稱、儲存範本與連線設定的變化；看不到現場 PVC 綁到哪份資料、既有物件的預設值、admission webhook 的改寫，以及舊資料是否可讀，這些要在測試環境驗證。</desc>
+  <rect width="1000" height="650" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">模板比較看得到與看不到的</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">範本相同，不代表現場也相同</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">渲染比較看得到</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">資源名稱改了</text>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">PVC 範本的規格</text>
+    <rect x="50" y="540" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="589.8" font-size="28" fill="#172b40" text-anchor="middle">Service 的埠與類型</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">要到測試環境才知道</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">現場 PVC 綁哪份資料</text>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">webhook 拒絕或改寫</text>
+    <rect x="520" y="540" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="589.8" font-size="28" fill="#172b40" text-anchor="middle">舊資料讀不讀得到</text>
+    <path d="M500 150 L500 620" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="754" viewBox="0 0 1000 754" role="img" aria-labelledby="title description">
+  <title id="title">數字到 7 位數就變成科學記號</title>
+  <desc id="description">config.sessionTTL 設 999999 時渲染成 -session-ttl=999999；設 1000000 變成 1e+06，設 31536000 變成 3.1536e+07，Headlamp 無法解析而 CrashLoopBackOff。</desc>
+  <rect width="1000" height="754" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">數字到 7 位數就變成科學記號</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Helm 讀到的是 float64，模板直接插進參數</text>
+    <text x="200" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">values 裡的值</text>
+    <text x="740" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">渲染出的參數</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">6 位數</text>
+    <rect x="50" y="244" width="300" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="200" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">999999</text>
+    <path d="M356 284 L524 284" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M512 274 L524 284 L512 294" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="440" y="270" font-size="22" fill="#3d607d" text-anchor="middle">helm template</text>
+    <rect x="530" y="244" width="420" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="740" y="293.1" font-size="26" fill="#172b40" text-anchor="middle">-session-ttl=999999</text>
+    <text x="50" y="394" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">7 位數</text>
+    <rect x="50" y="414" width="300" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="200" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">1000000</text>
+    <path d="M356 454 L524 454" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M512 444 L524 454 L512 464" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="440" y="440" font-size="22" fill="#3d607d" text-anchor="middle">helm template</text>
+    <rect x="530" y="414" width="420" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="740" y="463.1" font-size="26" fill="#172b40" text-anchor="middle">-session-ttl=1e+06</text>
+    <text x="50" y="564" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">一年</text>
+    <rect x="50" y="584" width="300" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="200" y="633.1" font-size="26" fill="#172b40" text-anchor="middle">31536000</text>
+    <path d="M356 624 L524 624" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M512 614 L524 624 L512 634" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="440" y="610" font-size="22" fill="#3d607d" text-anchor="middle">helm template</text>
+    <rect x="530" y="584" width="420" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="740" y="633.1" font-size="26" fill="#172b40" text-anchor="middle">-session-ttl=3.1536e+07</text>
+    <text x="500" y="706" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">Headlamp 解析失敗，CrashLoopBackOff</text>
+  </g>
+</svg>

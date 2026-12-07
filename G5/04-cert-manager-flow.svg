@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1040" viewBox="0 0 1000 1040" role="img" aria-labelledby="title description">
+  <title id="title">Certificate 從宣告到被入口使用</title>
+  <desc id="description">Certificate 產生 Order，Order 產生 Challenge 在公開 DNS 放 TXT，CA 查到後簽發，憑證存進 Secret 時 Ready=True；入口還要另外引用這個 Secret。</desc>
+  <rect width="1000" height="1040" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">Certificate 從宣告到被入口使用</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Ready=True 只走到 Secret，入口要另外設定</text>
+    <rect x="80" y="140" width="500" height="110" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="330" y="185.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Certificate</text>
+    <text x="330" y="223.7" font-size="24" fill="#4a5d70" text-anchor="middle">宣告要 app.example.com 的憑證</text>
+    <path d="M330 250 L330 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M320 274 L330 286 L340 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="290" width="500" height="110" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="330" y="335.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Order</text>
+    <text x="330" y="373.7" font-size="24" fill="#4a5d70" text-anchor="middle">向 CA 提出這次申請</text>
+    <path d="M330 400 L330 436" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M320 424 L330 436 L340 424" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="440" width="500" height="110" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="330" y="485.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Challenge</text>
+    <text x="330" y="523.7" font-size="24" fill="#4a5d70" text-anchor="middle">在公開 DNS 放 TXT 記錄</text>
+    <path d="M330 550 L330 586" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M320 574 L330 586 L340 574" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="590" width="500" height="110" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="330" y="635.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">CA 查到 TXT</text>
+    <text x="330" y="673.7" font-size="24" fill="#4a5d70" text-anchor="middle">簽發憑證</text>
+    <path d="M330 700 L330 736" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M320 724 L330 736 L340 724" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="740" width="500" height="110" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="330" y="785.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Secret（app-tls）</text>
+    <text x="330" y="823.7" font-size="24" fill="#4a5d70" text-anchor="middle">保存憑證，Ready=True</text>
+    <path d="M330 850 L330 886" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/><path d="M320 874 L330 886 L340 874" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="346" y="876" font-size="24" fill="#3d607d" text-anchor="start">要另外設定</text>
+    <rect x="80" y="890" width="500" height="110" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="330" y="935.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">HTTPS 入口</text>
+    <text x="330" y="973.7" font-size="24" fill="#4a5d70" text-anchor="middle">引用 app-tls 才會換新憑證</text>
+    <rect x="640" y="290" width="320" height="260" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="376.45" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">停在 pending？</text>
+    <text x="800" y="411.55" font-size="22" fill="#4a5d70" text-anchor="middle">先看卡在</text>
+    <text x="800" y="446.65" font-size="22" fill="#4a5d70" text-anchor="middle">Order 還是</text>
+    <text x="800" y="481.75" font-size="22" fill="#4a5d70" text-anchor="middle">Challenge</text>
+    <path d="M636 345 L584 345" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M596 335 L584 345 L596 355" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M636 495 L584 495" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M596 485 L584 495 L596 505" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="640" y="740" width="320" height="140" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="800" y="784" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">Ready=True</text>
+    <text x="800" y="819.1" font-size="22" fill="#4a5d70" text-anchor="middle">但網頁仍是舊憑證？</text>
+    <text x="800" y="854.2" font-size="22" fill="#4a5d70" text-anchor="middle">查入口的引用</text>
+    <path d="M800 884 L800 945 L584 945" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M596 935 L584 945 L596 955" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

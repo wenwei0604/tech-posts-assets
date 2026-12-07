@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="976" viewBox="0 0 1000 976" role="img" aria-labelledby="title description">
+  <title id="title">在原基底上加入 pgvector</title>
+  <desc id="description">第一階段以原本的 Legacy 映像為基底安裝編譯工具，用 PG_CONFIG 指向這套 PostgreSQL、OPTFLAGS 清空避免 -march=native，編好 pgvector；第二階段重新從原基底開始，只複製擴充檔，最終映像沒有 gcc。</desc>
+  <rect width="1000" height="976" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">在原基底上加入 pgvector</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">編譯工具留在第一階段，不進最終映像</text>
+    <rect x="180" y="150" width="640" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">階段一：原 Legacy 基底</text>
+    <text x="500" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">安裝編譯工具</text>
+    <path d="M500 265 L500 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 303 L500 315 L510 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="319" width="640" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="364.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">編譯 pgvector</text>
+    <text x="500" y="402.2" font-size="24" fill="#4a5d70" text-anchor="middle">PG_CONFIG、OPTFLAGS=""</text>
+    <path d="M500 434 L500 484" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/><path d="M490 472 L500 484 L510 472" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="514" y="470" font-size="24" fill="#3d607d" text-anchor="start">編譯產物</text>
+    <rect x="180" y="488" width="640" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="533.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">階段二：再從原基底開始</text>
+    <text x="500" y="571.2" font-size="24" fill="#4a5d70" text-anchor="middle">第二個 FROM</text>
+    <path d="M500 603 L500 653" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 641 L500 653 L510 641" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="657" width="640" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="706.8" font-size="28" fill="#172b40" text-anchor="middle">只複製擴充檔</text>
+    <path d="M500 743 L500 793" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 781 L500 793 L510 781" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="797" width="640" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="500" y="842.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">最終映像</text>
+    <text x="500" y="880.2" font-size="24" fill="#4a5d70" text-anchor="middle">有 vector，沒有 gcc</text>
+  </g>
+</svg>

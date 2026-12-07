@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="889" viewBox="0 0 1000 889" role="img" aria-labelledby="title description">
+  <title id="title">一次請求在包裝層裡走過的五步</title>
+  <desc id="description">包裝層先檢查請求，再把文字送進 CLI 的 stdin，確認程序成功退出，解析 result，最後包進回應的 message.content 回給客戶端；格式不符回 400，CLI 失敗回 502，逾時回 504。</desc>
+  <rect width="1000" height="889" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一次請求在包裝層裡走過的五步</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">每一步沒過，就回對應的錯誤碼</text>
+    <rect x="60" y="150" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="199.8" font-size="28" fill="#172b40" text-anchor="middle">① 檢查請求</text>
+    <path d="M564 190 L646 190" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 180 L646 190 L634 200" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="176" font-size="22" fill="#b45f1c" text-anchor="start">不符</text>
+    <rect x="650" y="138" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="181.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">格式錯誤或</text>
+    <text x="805" y="216.65" font-size="22" fill="#4a5d70" text-anchor="middle">未支援的功能：400</text>
+    <path d="M310 236 L310 286" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 274 L310 286 L320 274" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="290" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="339.8" font-size="28" fill="#172b40" text-anchor="middle">② 文字送進 CLI 的 stdin</text>
+    <path d="M310 376 L310 426" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 414 L310 426 L320 414" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="430" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">③ 確認程序成功退出</text>
+    <path d="M564 470 L646 470" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 460 L646 470 L634 480" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="456" font-size="22" fill="#b45f1c" text-anchor="start">失敗</text>
+    <rect x="650" y="418" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="461.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">卡住：504</text>
+    <text x="805" y="496.65" font-size="22" fill="#4a5d70" text-anchor="middle">非零退出：502</text>
+    <path d="M310 516 L310 566" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 554 L310 566 L320 554" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="570" width="500" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="619.8" font-size="28" fill="#172b40" text-anchor="middle">④ 從 stdout 解析 result</text>
+    <path d="M564 610 L646 610" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 600 L646 610 L634 620" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="574" y="596" font-size="22" fill="#b45f1c" text-anchor="start">不對</text>
+    <rect x="650" y="558" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="601.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">缺欄位或空答案</text>
+    <text x="805" y="636.65" font-size="22" fill="#4a5d70" text-anchor="middle">502</text>
+    <path d="M310 656 L310 706" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 694 L310 706 L320 694" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="710" width="500" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="310" y="755.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">⑤ 包進 choices[0]</text>
+    <text x="310" y="793.2" font-size="24" fill="#4a5d70" text-anchor="middle">message.content</text>
+  </g>
+</svg>

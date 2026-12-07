@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="569" viewBox="0 0 1000 569" role="img" aria-labelledby="title description">
+  <title id="title">單機要換成 SingleBinary</title>
+  <desc id="description">chart 預設的 SimpleScalable 把寫入與查詢拆成多組並需要物件儲存，單機裝不起來；SingleBinary 把主要工作放進一個 Loki 程序，搭配本機檔案系統。</desc>
+  <rect width="1000" height="569" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">單機要換成 SingleBinary</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">chart 預設是為正式環境設計的</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">chart 預設</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">SimpleScalable</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">寫入、查詢拆成多組</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="448.8" font-size="28" fill="#172b40" text-anchor="middle">需要物件儲存</text>
+    <text x="265" y="525" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">單機裝不起來</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">這篇的設定</text>
+    <rect x="520" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">SingleBinary</text>
+    <text x="735" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">backend、read、write 0 副本</text>
+    <path d="M735 315 L735 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 383 L735 395 L745 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="399" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="448.8" font-size="28" fill="#172b40" text-anchor="middle">本機檔案系統</text>
+    <text x="735" y="525" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">只跑一個 Pod</text>
+    <path d="M500 150 L500 539" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

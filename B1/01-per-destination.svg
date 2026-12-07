@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="638" viewBox="0 0 1000 638" role="img" aria-labelledby="title description">
+  <title id="title">一次請求，三份結果</title>
+  <desc id="description">呼叫端送出一則磁碟告警，通知服務處理完回 HTTP 200，回應本文逐項列出結果：Email 成功、A 成功、B 失敗。只看 200 就結束，B 的失敗就沒人處理。</desc>
+  <rect width="1000" height="638" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">一次請求，三份結果</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">HTTP 200 只代表請求處理完了</text>
+    <rect x="60" y="150" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">呼叫端送出磁碟告警</text>
+    <text x="310" y="233.2" font-size="24" fill="#4a5d70" text-anchor="middle">目的地 A、B，加寄 Email</text>
+    <path d="M310 265 L310 315" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 303 L310 315 L320 303" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="319" width="500" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="310" y="368.8" font-size="28" fill="#172b40" text-anchor="middle">通知服務回 HTTP 200</text>
+    <path d="M564 359 L646 359" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 349 L646 359 L634 369" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="307" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="805" y="350.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">只看 200 就結束？</text>
+    <text x="805" y="385.65" font-size="22" fill="#4a5d70" text-anchor="middle">B 的失敗沒人處理</text>
+    <path d="M310 405 L310 455" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 443 L310 455 L320 443" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="459" width="500" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="504.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">逐項結果</text>
+    <text x="310" y="542.2" font-size="24" fill="#4a5d70" text-anchor="middle">Email ok、A ok、B fail</text>
+    <path d="M564 513.5 L646 513.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 503.5 L646 513.5 L634 523.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="473.5" width="310" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="805" y="522.6" font-size="26" fill="#172b40" text-anchor="middle">只補送 B</text>
+  </g>
+</svg>

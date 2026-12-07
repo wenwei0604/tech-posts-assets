@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="880" viewBox="0 0 1000 880" role="img" aria-labelledby="title description">
+  <title id="title">打開網址時的三道檢查</title>
+  <desc id="description">瀏覽器依序經過名稱解析、網路連線、憑證驗證，三道都通過才正常使用；任一道沒過就出現對應的錯誤。</desc>
+  <rect width="1000" height="880" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">打開網址時的三道檢查</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">前一道沒過，後面的就輪不到</text>
+    <rect x="80" y="140" width="480" height="80" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3"/>
+    <text x="320" y="189.8" font-size="28" fill="#172b40" text-anchor="middle">瀏覽器打開 app.example.com</text>
+    <path d="M320 220 L320 266" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M310 254 L320 266 L330 254" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="270" width="480" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="320" y="329.8" font-size="28" fill="#172b40" text-anchor="middle">① 名稱解析：找得到嗎？</text>
+    <path d="M560 320 L636 320" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 310 L636 320 L624 330" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="572" y="306" font-size="24" fill="#b45f1c" text-anchor="start">沒過</text>
+    <rect x="640" y="280" width="300" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="790" y="329.1" font-size="26" fill="#172b40" text-anchor="middle">找不到主機名稱</text>
+    <path d="M320 370 L320 416" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M310 404 L320 416 L330 404" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="420" width="480" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="320" y="479.8" font-size="28" fill="#172b40" text-anchor="middle">② 網路連線：連得上嗎？</text>
+    <path d="M560 470 L636 470" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 460 L636 470 L624 480" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="572" y="456" font-size="24" fill="#b45f1c" text-anchor="start">沒過</text>
+    <rect x="640" y="430" width="300" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="790" y="479.1" font-size="26" fill="#172b40" text-anchor="middle">逾時或連線被拒絕</text>
+    <path d="M320 520 L320 566" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M310 554 L320 566 L330 554" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="570" width="480" height="100" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="320" y="629.8" font-size="28" fill="#172b40" text-anchor="middle">③ 憑證驗證：信得過嗎？</text>
+    <path d="M560 620 L636 620" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M624 610 L636 620 L624 630" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="572" y="606" font-size="24" fill="#b45f1c" text-anchor="start">沒過</text>
+    <rect x="640" y="580" width="300" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="790" y="629.1" font-size="26" fill="#172b40" text-anchor="middle">名稱不符或不受信任</text>
+    <path d="M320 670 L320 716" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M310 704 L320 716 L330 704" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="334" y="700" font-size="24" fill="#3d607d" text-anchor="start">三道都通過</text>
+    <rect x="80" y="720" width="480" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="320" y="769.8" font-size="28" fill="#172b40" text-anchor="middle">正常使用服務</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-labelledby="title description">
+  <title id="title">日常操作只改 Git</title>
+  <desc id="description">新增服務時在 apps 加檔案並 push，root 建立 Application，子 App 部署資源；移除時刪掉檔案，root 依 prune 刪除 Application，finalizer 再清掉資源。</desc>
+  <rect width="1000" height="548" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">日常操作只改 Git</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">新增與移除服務都不用 kubectl</text>
+    <text x="50" y="180" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">新增服務</text>
+    <rect x="50" y="200" width="250" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="175" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">apps/ 加檔案</text>
+    <text x="175" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">push</text>
+    <path d="M306 254.5 L369 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M357 244.5 L369 254.5 L357 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="375" y="200" width="250" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">root 建立</text>
+    <text x="500" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">Application</text>
+    <path d="M631 254.5 L694 254.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M682 244.5 L694 254.5 L682 264.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="700" y="200" width="250" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="825" y="246.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">子 App</text>
+    <text x="825" y="281.15" font-size="22" fill="#4a5d70" text-anchor="middle">部署資源</text>
+    <text x="50" y="379" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">移除服務</text>
+    <rect x="50" y="399" width="250" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="175" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">刪掉 apps/</text>
+    <text x="175" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">的檔案</text>
+    <path d="M306 453.5 L369 453.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M357 443.5 L369 453.5 L357 463.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="375" y="399" width="250" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">root 依 prune</text>
+    <text x="500" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">刪 Application</text>
+    <path d="M631 453.5 L694 453.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M682 443.5 L694 453.5 L682 463.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="700" y="399" width="250" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="825" y="445.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">finalizer</text>
+    <text x="825" y="480.15" font-size="22" fill="#4a5d70" text-anchor="middle">清掉資源</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title description">
+  <title id="title">加了功能，不等於重新整修</title>
+  <desc id="description">自建映像改了映像來源並加入 pgvector 0.8.6，啟動方式與原映像一致；但舊基底仍不再更新，版本固定與長期換到持續維護的映像仍是獨立的工作。</desc>
+  <rect width="1000" height="650" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">加了功能，不等於重新整修</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">映像能啟動，和基底有人修補是兩件事</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">這次改變的</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">映像來源補齊</text>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">加入 pgvector 0.8.6</text>
+    <rect x="50" y="540" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="589.8" font-size="28" fill="#172b40" text-anchor="middle">啟動方式與原映像一致</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">沒有改變的</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">舊基底仍不再更新</text>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">基底與擴充要自己維護</text>
+    <rect x="520" y="540" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="589.8" font-size="28" fill="#172b40" text-anchor="middle">長期仍要換映像</text>
+    <path d="M500 150 L500 620" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

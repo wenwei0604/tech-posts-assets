@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="841" viewBox="0 0 1000 841" role="img" aria-labelledby="title description">
+  <title id="title">轉換工具交出的是草稿</title>
+  <desc id="description">force-ssl-redirect 被標為不支援，但因 Ingress 有 TLS 仍產生正確的 308 轉址；whitelist-source-range 轉換失敗，白名單直接消失；proxy-read-timeout 轉成 timeouts.request，但數字變成 10 倍。</desc>
+  <rect width="1000" height="841" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">轉換工具交出的是草稿</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">ingress2gateway v1.2.0 處理三個 annotation 的結果</text>
+    <text x="240" y="180" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">原本的 annotation</text>
+    <text x="750" y="180" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">轉換結果</text>
+    <text x="50" y="224" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">HTTPS 轉址</text>
+    <rect x="50" y="244" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="307.6" font-size="26" fill="#172b40" text-anchor="middle">force-ssl-redirect</text>
+    <path d="M436 298.5 L544 298.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 288.5 L544 298.5 L532 308.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="490" y="284.5" font-size="22" fill="#3d607d" text-anchor="middle">轉換</text>
+    <rect x="550" y="244" width="400" height="109" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="750" y="290.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">仍產生 308 轉址</text>
+    <text x="750" y="325.15" font-size="22" fill="#4a5d70" text-anchor="middle">結果是對的</text>
+    <text x="50" y="423" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">IP 白名單</text>
+    <rect x="50" y="443" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="506.6" font-size="26" fill="#172b40" text-anchor="middle">whitelist-source-range</text>
+    <path d="M436 497.5 L544 497.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 487.5 L544 497.5 L532 507.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="490" y="483.5" font-size="22" fill="#3d607d" text-anchor="middle">轉換</text>
+    <rect x="550" y="443" width="400" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="750" y="489.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">轉換失敗</text>
+    <text x="750" y="524.15" font-size="22" fill="#4a5d70" text-anchor="middle">路由沒有任何限制</text>
+    <text x="50" y="622" font-size="28" font-weight="700" fill="#172b40" text-anchor="start">逾時</text>
+    <rect x="50" y="642" width="380" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="240" y="705.6" font-size="26" fill="#172b40" text-anchor="middle">proxy-read-timeout: 60</text>
+    <path d="M436 696.5 L544 696.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 686.5 L544 696.5 L532 706.5" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="490" y="682.5" font-size="22" fill="#3d607d" text-anchor="middle">轉換</text>
+    <rect x="550" y="642" width="400" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="750" y="688.05" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">timeouts.request</text>
+    <text x="750" y="723.15" font-size="22" fill="#4a5d70" text-anchor="middle">10m0s（應為 1 分鐘）</text>
+    <text x="500" y="793" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">警告要逐條看，行為要自己驗證</text>
+  </g>
+</svg>

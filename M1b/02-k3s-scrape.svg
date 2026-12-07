@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="676" viewBox="0 0 1000 676" role="img" aria-labelledby="title description">
+  <title id="title">k3s 上三條告警為什麼永遠 firing</title>
+  <desc id="description">chart 預設會抓 kube-proxy、scheduler、controller-manager，在 k3s 上找不到目標，15 分鐘後三條 Down 告警永遠 firing；本文關掉這三組抓取設定，Kubernetes 元件照常運作。</desc>
+  <rect width="1000" height="676" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">k3s 上三條告警為什麼永遠 firing</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">關掉的是監控設定，不是元件本身</text>
+    <rect x="60" y="150" width="500" height="147" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="310" y="195.5" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">chart 預設抓取</text>
+    <text x="310" y="233.3" font-size="24" fill="#4a5d70" text-anchor="middle">kubeProxy、kubeScheduler、</text>
+    <text x="310" y="271.1" font-size="24" fill="#4a5d70" text-anchor="middle">kubeControllerManager</text>
+    <path d="M564 223.5 L646 223.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M634 213.5 L646 223.5 L634 233.5" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="650" y="154" width="310" height="139" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="805" y="197.5" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">本文的做法</text>
+    <text x="805" y="232.6" font-size="22" fill="#4a5d70" text-anchor="middle">關掉這三組抓取設定</text>
+    <text x="805" y="267.7" font-size="22" fill="#4a5d70" text-anchor="middle">元件照常運作</text>
+    <path d="M310 303 L310 353" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 341 L310 353 L320 341" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="357" width="500" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="406.8" font-size="28" fill="#172b40" text-anchor="middle">k3s 上找不到目標</text>
+    <path d="M310 443 L310 493" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 481 L310 493 L320 481" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="497" width="500" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="310" y="542.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">15 分鐘後</text>
+    <text x="310" y="580.2" font-size="24" fill="#4a5d70" text-anchor="middle">三條 ...Down 永遠 firing</text>
+  </g>
+</svg>

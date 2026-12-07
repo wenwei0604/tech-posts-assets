@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="678" viewBox="0 0 1000 678" role="img" aria-labelledby="title description">
+  <title id="title">關掉 Alertmanager 後，哪些通知會消失</title>
+  <desc id="description">Prometheus 預設的 148 條規則仍會在 Alerts 頁觸發，但通知出口 Alertmanager 已關閉，所以收不到；寫在 Grafana 的規則經通知策略與聯絡點送出，才收得到。</desc>
+  <rect width="1000" height="678" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">關掉 Alertmanager 後，哪些通知會消失</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">Prometheus 規則只會亮燈，不會通知</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">Prometheus 預設規則</text>
+    <rect x="50" y="200" width="430" height="109" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="245.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">規則觸發</text>
+    <text x="265" y="283.2" font-size="24" fill="#4a5d70" text-anchor="middle">Alerts 頁亮起</text>
+    <path d="M265 315 L265 395" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 383 L265 395 L275 383" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="399" width="430" height="109" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="444.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">Alertmanager</text>
+    <text x="265" y="482.2" font-size="24" fill="#4a5d70" text-anchor="middle">已關閉</text>
+    <text x="265" y="554" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">收不到通知</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">Grafana 規則</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">規則觸發</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">通知策略與聯絡點</text>
+    <text x="735" y="496" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">收得到通知</text>
+    <path d="M500 150 L500 568" stroke="#c3ccd6" stroke-width="2"/>
+    <rect x="50" y="578" width="900" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="627.1" font-size="26" fill="#172b40" text-anchor="middle">關閉前先盤點：需要的規則要在 Grafana 重寫或匯入</text>
+  </g>
+</svg>

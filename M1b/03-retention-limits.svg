@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title description">
+  <title id="title">7 天和 4 GB，先到先生效</title>
+  <desc id="description">資料多時，第三天就超過 4 GB，會先刪舊資料而留不到 7 天；資料少時，4 GB 用不完，主要受 7 天限制。</desc>
+  <rect width="1000" height="540" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">7 天和 4 GB，先到先生效</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">兩道限制，不是加總</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">資料很多</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">第 3 天就超過 4 GB</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="370" width="430" height="80" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">依容量先刪舊資料</text>
+    <text x="265" y="496" font-size="26" font-weight="700" fill="#b45f1c" text-anchor="middle">留不到 7 天</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">資料很少</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">4 GB 用不完</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="520" y="370" width="430" height="80" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="419.8" font-size="28" fill="#172b40" text-anchor="middle">滿 7 天的資料被刪</text>
+    <text x="735" y="496" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">保留 7 天</text>
+    <path d="M500 150 L500 510" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>

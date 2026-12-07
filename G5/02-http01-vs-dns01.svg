@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title description">
+  <title id="title">CA 去哪裡確認網域是你的</title>
+  <desc id="description">HTTP-01 由 CA 連到網站入口讀驗證檔，入口要能從公網連到；DNS-01 由 CA 查公開 DNS 的 TXT 記錄，網站本身不必公開。</desc>
+  <rect width="1000" height="760" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">CA 去哪裡確認網域是你的</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">差別在 CA 檢查的地方</text>
+    <text x="265" y="170" font-size="34" font-weight="700" fill="#172b40" text-anchor="middle">HTTP-01</text>
+    <rect x="60" y="200" width="410" height="90" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="254.8" font-size="28" fill="#172b40" text-anchor="middle">憑證機構（CA）</text>
+    <path d="M265 290 L265 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 398 L265 410 L275 398" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="360" font-size="24" fill="#3d607d" text-anchor="start">從公網連到 80 埠</text>
+    <rect x="60" y="414" width="410" height="120" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="464.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">網站入口</text>
+    <text x="265" y="502.7" font-size="24" fill="#4a5d70" text-anchor="middle">放驗證檔</text>
+    <text x="265" y="590" font-size="28" font-weight="700" fill="#b45f1c" text-anchor="middle">網站入口要對公網開放</text>
+    <text x="735" y="170" font-size="34" font-weight="700" fill="#172b40" text-anchor="middle">DNS-01</text>
+    <rect x="530" y="200" width="410" height="90" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="254.8" font-size="28" fill="#172b40" text-anchor="middle">憑證機構（CA）</text>
+    <path d="M735 290 L735 410" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 398 L735 410 L745 398" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="752" y="360" font-size="24" fill="#3d607d" text-anchor="start">查詢 DNS</text>
+    <rect x="530" y="414" width="410" height="120" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="464.9" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">公開 DNS</text>
+    <text x="735" y="502.7" font-size="24" fill="#4a5d70" text-anchor="middle">放 TXT 記錄</text>
+    <text x="735" y="590" font-size="28" font-weight="700" fill="#2f7d4f" text-anchor="middle">網站本身不必公開</text>
+    <path d="M500 150 L500 620" stroke="#c3ccd6" stroke-width="2"/>
+    <rect x="530" y="640" width="410" height="80" rx="12" fill="#f5f5f5" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="735" y="689.1" font-size="26" fill="#172b40" text-anchor="middle">內網服務：CA 不會連進來</text>
+  </g>
+</svg>
