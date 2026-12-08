@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="402" viewBox="0 0 640 402">
+<title>第一棒回來後，看它帶回了什麼</title><desc>第一棒缺工具時停下並回報原因；拿到可核對的資料時，才走到預覽與確認。</desc>
+<rect width="640" height="402" fill="#fbfaf5"/>
+<text x="25" y="48" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#193943">第一棒回來後，看它帶回了什麼</text>
+<rect x="24" y="72" width="592" height="83" rx="12" fill="#e1ebf4"/>
+<text x="42" y="124" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#193943">研究角色回報</text>
+<text x="252" y="124" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">PM 檢查回報內容</text>
+<path d="M80 155 V321 H115 M80 214 H115" stroke="#52747a" stroke-width="3" fill="none"/>
+<rect x="111" y="174" width="503" height="92" rx="12" fill="#f5e6ce"/>
+<text x="130" y="210" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#193943">缺少查詢工具</text>
+<text x="130" y="249" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">停在第一棒，說明缺什麼</text>
+<rect x="111" y="280" width="503" height="92" rx="12" fill="#dceee7"/>
+<text x="130" y="316" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#193943">有來源和展期</text>
+<text x="130" y="355" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">展示草稿，等使用者確認</text>
+</svg>
