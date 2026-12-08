@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="535" viewBox="0 0 640 535">
+<title>誰拿著這一棒的結果？</title><desc>研究角色把資料交回 PM；使用者看過內容和目標頁後，PM 才請整理角色寫入並取得回報。</desc>
+<rect width="640" height="535" fill="#fbfaf5"/>
+<text x="25" y="48" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#193943">誰拿著這一棒的結果？</text>
+<rect x="28" y="74" width="584" height="87" rx="12" fill="#dceee7"/>
+<text x="46" y="127" font-family="Noto Sans CJK TC, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#193943">研究角色</text>
+<text x="209" y="127" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#193943">查到開放時間，附上來源</text>
+<path d="M318 164 v15 m-6 -6 l6 6 6 -6" fill="none" stroke="#52747a" stroke-width="3"/>
+<rect x="28" y="191" width="584" height="87" rx="12" fill="#e1ebf4"/>
+<text x="46" y="244" font-family="Noto Sans CJK TC, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#193943">PM</text>
+<text x="209" y="244" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#193943">展示這一列資料和目標頁</text>
+<path d="M318 281 v15 m-6 -6 l6 6 6 -6" fill="none" stroke="#52747a" stroke-width="3"/>
+<rect x="28" y="308" width="584" height="87" rx="12" fill="#f8e8ce"/>
+<text x="46" y="361" font-family="Noto Sans CJK TC, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#193943">使用者</text>
+<text x="209" y="361" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#193943">看過內容，同意寫入</text>
+<path d="M318 398 v15 m-6 -6 l6 6 6 -6" fill="none" stroke="#52747a" stroke-width="3"/>
+<rect x="28" y="425" width="584" height="87" rx="12" fill="#dceee7"/>
+<text x="46" y="478" font-family="Noto Sans CJK TC, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#193943">整理角色</text>
+<text x="209" y="478" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#193943">寫入指定頁，回報結果</text>
+</svg>

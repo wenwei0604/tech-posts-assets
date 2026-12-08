@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="345" viewBox="0 0 640 345">
+<title>同一句話裡的兩個動作</title><desc>查展覽交給研究角色；存進指定筆記交給整理角色。</desc>
+<rect width="640" height="345" fill="#fbfaf5"/>
+<text x="25" y="48" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#193943">同一句話裡的兩個動作</text>
+<rect x="22" y="78" width="596" height="108" rx="12" fill="#dceee7"/>
+<text x="42" y="124" font-family="Noto Sans CJK TC, sans-serif" font-size="33" font-weight="700" text-anchor="start" fill="#193943">查展覽</text>
+<text x="185" y="118" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#193943">研究角色</text>
+<text x="185" y="160" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">讀公告，帶回時段與來源</text>
+<rect x="22" y="203" width="596" height="108" rx="12" fill="#e1ebf4"/>
+<text x="42" y="249" font-family="Noto Sans CJK TC, sans-serif" font-size="33" font-weight="700" text-anchor="start" fill="#193943">存筆記</text>
+<text x="185" y="243" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#193943">整理角色</text>
+<text x="185" y="285" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">拿到材料後，寫到指定頁</text>
+</svg>
