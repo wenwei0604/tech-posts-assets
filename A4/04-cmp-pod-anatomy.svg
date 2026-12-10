@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+  <title id="title">Argo CD repo-server Pod 裡的三個容器與掛載</title>
+  <desc id="description">repo-server Pod 裡由 initContainer 下載 sops 到共用 emptyDir；主容器提供 argocd-cmp-server 給 sidecar；helm-sops sidecar 以非 root 執行，掛載 plugin.yaml、唯讀的 cmp-age-key Secret、sops 工具目錄與獨立 /tmp。</desc>
+  <rect width="1000" height="620" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="60" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">repo-server Pod 裡的容器與掛載分工</text>
+    <text x="500" y="100" font-size="24" fill="#4a5d70" text-anchor="middle">不必自己重包 Argo CD 映像，用 initContainer 補上 sops 即可</text>
+
+    <rect x="40" y="128" width="920" height="364" rx="16" fill="#fafbfd" stroke="#60758a" stroke-width="3" stroke-dasharray="10,6"/>
+    <text x="70" y="164" font-size="24" font-weight="700" fill="#4a5d70" text-anchor="start">argocd-repo-server Pod</text>
+
+    <rect x="70" y="186" width="260" height="150" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="200" y="228" font-size="25" font-weight="700" fill="#172b40" text-anchor="middle">initContainer</text>
+    <text x="200" y="264" font-size="21" fill="#4a5d70" text-anchor="middle">啟動時準備 sops</text>
+    <text x="200" y="298" font-size="21" fill="#4a5d70" text-anchor="middle">寫入 /custom-tools</text>
+
+    <rect x="370" y="186" width="260" height="150" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="500" y="228" font-size="25" font-weight="700" fill="#172b40" text-anchor="middle">repo-server</text>
+    <text x="500" y="264" font-size="21" fill="#4a5d70" text-anchor="middle">負責 git fetch 與派工</text>
+    <text x="500" y="298" font-size="21" fill="#4a5d70" text-anchor="middle">提供 argocd-cmp-server</text>
+
+    <rect x="670" y="186" width="260" height="150" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="800" y="228" font-size="25" font-weight="700" fill="#172b40" text-anchor="middle">helm-sops sidecar</text>
+    <text x="800" y="264" font-size="21" fill="#4a5d70" text-anchor="middle">非 root 跑 CMP server</text>
+    <text x="800" y="298" font-size="21" fill="#4a5d70" text-anchor="middle">sops -d + helm template</text>
+
+    <rect x="70" y="366" width="200" height="96" rx="10" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="2.5"/>
+    <text x="170" y="408" font-size="22" font-weight="700" fill="#172b40" text-anchor="middle">/custom-tools</text>
+    <text x="170" y="440" font-size="19" fill="#4a5d70" text-anchor="middle">emptyDir 放 sops</text>
+
+    <rect x="290" y="366" width="200" height="96" rx="10" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="2.5"/>
+    <text x="390" y="408" font-size="22" font-weight="700" fill="#172b40" text-anchor="middle">plugin.yaml</text>
+    <text x="390" y="440" font-size="19" fill="#4a5d70" text-anchor="middle">ConfigMap 設定</text>
+
+    <rect x="510" y="366" width="200" height="96" rx="10" fill="#fdf0e6" stroke="#b45f1c" stroke-width="2.5"/>
+    <text x="610" y="408" font-size="22" font-weight="700" fill="#172b40" text-anchor="middle">/age-key（唯讀）</text>
+    <text x="610" y="440" font-size="19" fill="#4a5d70" text-anchor="middle">cmp-age-key Secret</text>
+
+    <rect x="730" y="366" width="200" height="96" rx="10" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="2.5"/>
+    <text x="830" y="408" font-size="22" font-weight="700" fill="#172b40" text-anchor="middle">/tmp 暫存</text>
+    <text x="830" y="440" font-size="19" fill="#4a5d70" text-anchor="middle">emptyDir 結束即清</text>
+
+    <rect x="40" y="514" width="920" height="76" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="561" font-size="24" fill="#172b40" text-anchor="middle">升級 Argo CD chart 時，helm-sops sidecar 的映像 tag 要記得一起升級</text>
+  </g>
+</svg>

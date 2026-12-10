@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title description">
+  <title id="title">SOPS 只加密值、保留鍵名結構</title>
+  <desc id="description">SOPS 加密後的 YAML 保留原本的鍵名與縮排結構，只把每個值換成 ENC 開頭的密文，並在檔尾加上 sops 中繼資料；審查 PR 時看得出改了哪個欄位，但看不到真實密碼。</desc>
+  <rect width="1000" height="580" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="60" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">SOPS 加密前後：保留鍵名，只鎖住值</text>
+    <text x="500" y="100" font-size="24" fill="#4a5d70" text-anchor="middle">不用整檔變亂碼，Git diff 仍看得出改了哪一個設定鍵</text>
+
+    <text x="255" y="164" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">加密前（本機明文）</text>
+    <rect x="40" y="186" width="430" height="256" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="68" y="232" font-size="21" font-family="monospace" fill="#172b40">demoApp:</text>
+    <text x="92" y="268" font-size="21" font-family="monospace" fill="#172b40">dbPassword: &quot;example-pass&quot;</text>
+    <text x="92" y="304" font-size="21" font-family="monospace" fill="#172b40">apiToken: &quot;example-token&quot;</text>
+    <text x="68" y="374" font-size="22" font-weight="700" fill="#b45f1c">留在 gitignore，不 commit</text>
+    <text x="68" y="410" font-size="21" fill="#4a5d70">只在需要編輯或本機測試時使用</text>
+
+    <path d="M478 314 L520 314" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M508 304 L520 314 L508 324" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="745" y="164" font-size="28" font-weight="700" fill="#2f7d4f" text-anchor="middle">加密後（提交進 Git）</text>
+    <rect x="530" y="186" width="430" height="256" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="556" y="232" font-size="20" font-family="monospace" fill="#172b40">demoApp:</text>
+    <text x="578" y="266" font-size="19" font-family="monospace" fill="#172b40">dbPassword: ENC[AES256,...]</text>
+    <text x="578" y="300" font-size="19" font-family="monospace" fill="#172b40">apiToken: ENC[AES256,...]</text>
+    <text x="556" y="344" font-size="19" font-family="monospace" fill="#4a5d70">sops:</text>
+    <text x="578" y="378" font-size="19" font-family="monospace" fill="#4a5d70">age: [recipient, enc...]</text>
+    <text x="578" y="412" font-size="19" font-family="monospace" fill="#4a5d70">mac: ENC[AES256,...]</text>
+
+    <rect x="40" y="472" width="920" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="521" font-size="24" fill="#172b40" text-anchor="middle">有 mac 驗證完整性：有人在 Git 裡偷改鍵名或密文，解密時會直接失敗</text>
+  </g>
+</svg>
