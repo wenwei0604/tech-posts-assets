@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="607" viewBox="0 0 1000 607" role="img" aria-labelledby="title description">
+  <title id="title">兩種回收，各清各的</title>
+  <desc id="description">節點快取由 kubelet 依磁碟門檻自動回收，用到 70% 開始、清到 60%，閒置 7 天也回收；registry 裡被覆蓋的舊內容，要在沒人 push 時手動跑 garbage collect。</desc>
+  <rect width="1000" height="607" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="40" font-weight="700" fill="#172b40" text-anchor="middle">兩種回收，各清各的</text>
+    <text x="500" y="106" font-size="26" fill="#4a5d70" text-anchor="middle">節點快取自動回收，registry 要手動清</text>
+    <text x="265" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">節點快取</text>
+    <rect x="50" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">每個節點的 containerd</text>
+    <path d="M265 286 L265 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M255 354 L265 366 L275 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="279" y="334" font-size="22" fill="#3d607d" text-anchor="start">kubelet 依門檻</text>
+    <rect x="50" y="370" width="430" height="147" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="415.5" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">用到 70% 開始回收</text>
+    <text x="265" y="453.3" font-size="24" fill="#4a5d70" text-anchor="middle">清到 60% 為止</text>
+    <text x="265" y="491.1" font-size="24" fill="#4a5d70" text-anchor="middle">閒置 7 天也回收</text>
+    <text x="265" y="563" font-size="26" font-weight="700" fill="#2f7d4f" text-anchor="middle">自動</text>
+    <text x="735" y="176" font-size="32" font-weight="700" fill="#172b40" text-anchor="middle">registry</text>
+    <rect x="520" y="200" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="249.8" font-size="28" fill="#172b40" text-anchor="middle">被覆蓋的舊版本內容</text>
+    <path d="M735 286 L735 366" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M725 354 L735 366 L745 354" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749" y="334" font-size="22" fill="#3d607d" text-anchor="start">先確認沒人在 push</text>
+    <rect x="520" y="370" width="430" height="109" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="735" y="415.4" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">garbage collect</text>
+    <text x="735" y="453.2" font-size="24" fill="#4a5d70" text-anchor="middle">先用 --dry-run 預覽</text>
+    <text x="735" y="525" font-size="26" font-weight="700" fill="#4a5d70" text-anchor="middle">手動</text>
+    <path d="M500 150 L500 577" stroke="#c3ccd6" stroke-width="2"/>
+  </g>
+</svg>
