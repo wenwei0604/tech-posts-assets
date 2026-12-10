@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+  <title id="title">回收門檻不能低於平時使用量</title>
+  <desc id="description">系統與正在使用的映像已佔約 56% 且刪不掉。設成 50% 開始、清到 40% 時，kubelet 每 5 分鐘都嘗試釋放卻可刪為零，反覆留下 ImageGCFailed；調到 70% 與 60% 留在工作集之上，再配 7 天閒置回收，就能正常運作。</desc>
+  <rect width="1000" height="620" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="62" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">回收門檻不能低於平時使用量</text>
+    <text x="500" y="104" font-size="25" fill="#4a5d70" text-anchor="middle">假設系統與正在跑的映像合計已佔磁碟約 56%（刪不掉）</text>
+
+    <text x="265" y="170" font-size="30" font-weight="700" fill="#b45f1c" text-anchor="middle">設成 50% / 40%（過低）</text>
+    <rect x="50" y="196" width="430" height="106" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="241" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">目前 56% 已超過 50%</text>
+    <text x="265" y="279" font-size="23" fill="#4a5d70" text-anchor="middle">每 5 分鐘觸發一次回收</text>
+    <path d="M265 308 L265 376" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M255 364 L265 376 L275 364" fill="none" stroke="#b45f1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="280" y="350" font-size="22" fill="#b45f1c" text-anchor="start">可刪映像 = 0</text>
+    <rect x="50" y="382" width="430" height="106" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="265" y="427" font-size="27" font-weight="700" fill="#172b40" text-anchor="middle">每輪失敗：ImageGCFailed</text>
+    <text x="265" y="465" font-size="23" fill="#4a5d70" text-anchor="middle">永遠清不到 40%，持續報錯</text>
+
+    <path d="M500 148 L500 498" stroke="#c3ccd6" stroke-width="2"/>
+
+    <text x="735" y="170" font-size="30" font-weight="700" fill="#2f7d4f" text-anchor="middle">調成 70% / 60%（高於工作集）</text>
+    <rect x="520" y="196" width="430" height="106" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="241" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">目前 56% 低於 70%</text>
+    <text x="735" y="279" font-size="23" fill="#4a5d70" text-anchor="middle">平時由 7 天閒置門檻清理舊檔</text>
+    <path d="M735 308 L735 376" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M725 364 L735 376 L745 364" fill="none" stroke="#2f7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="750" y="350" font-size="22" fill="#2f7d4f" text-anchor="start">真長到 70% 才出手</text>
+    <rect x="520" y="382" width="430" height="106" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="427" font-size="27" font-weight="700" fill="#172b40" text-anchor="middle">清回 60% 即停止</text>
+    <text x="735" y="465" font-size="23" fill="#4a5d70" text-anchor="middle">只清可刪舊映像，不再誤報</text>
+
+    <rect x="50" y="514" width="900" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="563" font-size="25" fill="#172b40" text-anchor="middle">先量出系統與使用中映像的基線比例，再把高低門檻設在基線之上</text>
+  </g>
+</svg>
