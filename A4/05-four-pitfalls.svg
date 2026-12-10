@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="title description">
+  <title id="title">CMP 加 SOPS 最常踩的四個坑</title>
+  <desc id="description">四個常見地雷與對應解法：已追蹤明文檔不受 gitignore 保護需確認 git status；解密檔必須疊在 helm template 最後避免被預設值蓋掉；升級 Argo CD 時要同步升 sidecar 映像版本並給足記憶體；age 私鑰不在 Git 裡，建叢集前要先建立並離線備份。</desc>
+  <rect width="1000" height="640" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="60" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">實作最常踩的四個坑與對策</text>
+    <text x="500" y="100" font-size="24" fill="#4a5d70" text-anchor="middle">照後果找原因，這四件事出錯時最耗時間</text>
+
+    <rect x="50" y="132" width="900" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="84" y="176" font-size="24" font-weight="700" fill="#b45f1c" text-anchor="start">坑 1｜明文進 Git</text>
+    <text x="320" y="176" font-size="23" font-weight="700" fill="#172b40" text-anchor="start">.gitignore 擋不住「已經被追蹤」的檔案</text>
+    <text x="320" y="212" font-size="21" fill="#4a5d70" text-anchor="start">提交前必看 git status；一旦誤推要移出追蹤並輪換憑證</text>
+
+    <rect x="50" y="254" width="900" height="104" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="84" y="298" font-size="24" font-weight="700" fill="#2f5f9e" text-anchor="start">坑 2｜密碼被蓋掉</text>
+    <text x="320" y="298" font-size="23" font-weight="700" fill="#172b40" text-anchor="start">其他 values-*.yaml 的佔位值覆蓋了解密內容</text>
+    <text x="320" y="334" font-size="21" fill="#4a5d70" text-anchor="start">helm template 的 -f &quot;$SECRETS_PLAIN&quot; 永遠放最後</text>
+
+    <rect x="50" y="376" width="900" height="104" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="84" y="420" font-size="24" font-weight="700" fill="#2f5f9e" text-anchor="start">坑 3｜升級漏改</text>
+    <text x="320" y="420" font-size="23" font-weight="700" fill="#172b40" text-anchor="start">sidecar 映像 tag 不會跟著 Argo CD chart 自動升級</text>
+    <text x="320" y="456" font-size="21" fill="#4a5d70" text-anchor="start">升級時同步改 sidecar 版本，並替大 chart 留足 memory limit</text>
+
+    <rect x="50" y="498" width="900" height="104" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="84" y="542" font-size="24" font-weight="700" fill="#2f7d4f" text-anchor="start">坑 4｜私鑰遺失</text>
+    <text x="320" y="542" font-size="23" font-weight="700" fill="#172b40" text-anchor="start">同步前沒建 cmp-age-key 會全部渲染失敗</text>
+    <text x="320" y="578" font-size="21" fill="#4a5d70" text-anchor="start">建置順序先把私鑰 Secret 建好，並額外離線備份一把</text>
+  </g>
+</svg>

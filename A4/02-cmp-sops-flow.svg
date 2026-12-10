@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description">
+  <title id="title">加密檔案從本機到叢集的完整流程</title>
+  <desc id="description">本機用 age 公鑰透過 SOPS 加密設定檔推進 Git；Argo CD repo-server 抓回後交給 helm-sops CMP sidecar，讀取唯讀掛載的 age 私鑰暫時解密並執行 helm template，最後把渲染結果交給 Argo CD 套用，暫存檔結束即刪。</desc>
+  <rect width="1000" height="720" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="60" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">從加密進 Git 到叢集渲染的完整流程</text>
+    <text x="500" y="100" font-size="24" fill="#4a5d70" text-anchor="middle">公鑰負責上鎖進 Git，私鑰只留在叢集的 Argo CD 命名空間</text>
+
+    <rect x="40" y="130" width="920" height="86" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="72" y="168" font-size="24" font-weight="700" fill="#2f5f9e" text-anchor="start">1. 本機加密</text>
+    <text x="235" y="168" font-size="22" font-weight="700" fill="#172b40" text-anchor="start">用 .sops.yaml 的 age 公鑰加密成 values-secrets.sops.yaml</text>
+    <text x="235" y="200" font-size="20" fill="#4a5d70" text-anchor="start">只有密文檔會 commit 進 Git；明文檔保持 gitignore</text>
+
+    <path d="M500 222 L500 256" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M490 244 L500 256 L510 244" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="40" y="262" width="920" height="86" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="72" y="300" font-size="24" font-weight="700" fill="#2f5f9e" text-anchor="start">2. 抓取檔案</text>
+    <text x="235" y="300" font-size="22" font-weight="700" fill="#172b40" text-anchor="start">Argo CD repo-server 抓回 chart 與密文檔，交給 CMP sidecar</text>
+    <text x="235" y="332" font-size="20" fill="#4a5d70" text-anchor="start">Application 指定使用 helm-sops 外掛，不再走內建 Helm</text>
+
+    <path d="M500 354 L500 388" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M490 376 L500 388 L510 376" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="40" y="394" width="920" height="100" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="72" y="434" font-size="24" font-weight="700" fill="#2f7d4f" text-anchor="start">3. 渲染解密</text>
+    <text x="235" y="434" font-size="22" font-weight="700" fill="#172b40" text-anchor="start">讀唯讀掛載的 cmp-age-key，執行 sops -d 再餵給 helm template</text>
+    <text x="235" y="470" font-size="20" fill="#4a5d70" text-anchor="start">明文只存在短暫的 /tmp 暫存檔，腳本結束時由 trap 立即刪除</text>
+
+    <path d="M500 500 L500 534" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M490 522 L500 534 L510 522" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="40" y="540" width="920" height="72" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="72" y="585" font-size="24" font-weight="700" fill="#2f5f9e" text-anchor="start">4. 套用叢集</text>
+    <text x="235" y="585" font-size="22" font-weight="700" fill="#172b40" text-anchor="start">Argo CD 比對渲染出的 YAML，同步成叢集內的 Secret 與部署</text>
+
+    <rect x="40" y="632" width="920" height="68" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="675" font-size="24" fill="#172b40" text-anchor="middle">Git 永遠沒有明文；解開明文的邊界只在 CMP 渲染與叢集 Secret</text>
+  </g>
+</svg>
