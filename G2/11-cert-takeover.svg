@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title description">
+  <title id="title">不刪憑證的接管順序與續期驗證</title>
+  <desc id="description">從 Ingress 搬到 Gateway 時，先明確建立 Certificate 管理、拿掉舊 Ingress 的 issuer 註記，再解除原本的 ownerReferences，確認既有 Certificate 與 Secret UID 不變；最後對到期窗口內的憑證實測一次 DNS-01 續期並核對 443 指紋。</desc>
+  <rect width="1000" height="620" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="62" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">不刪憑證的接管順序與續期驗證</text>
+    <text x="500" y="102" font-size="25" fill="#4a5d70" text-anchor="middle">把 TLS 憑證從 Ingress 交給 Gateway 管理，且不中斷線上服務</text>
+
+    <rect x="50" y="132" width="900" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="84" y="181" font-size="25" font-weight="700" fill="#2f5f9e" text-anchor="start">步驟 1</text>
+    <text x="195" y="181" font-size="24" fill="#172b40" text-anchor="start">明確宣告 Certificate 管理，拿掉舊 Ingress 的 issuer 註記</text>
+
+    <path d="M500 218 L500 250" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M490 238 L500 250 L510 238" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="50" y="256" width="900" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="84" y="305" font-size="25" font-weight="700" fill="#2f5f9e" text-anchor="start">步驟 2</text>
+    <text x="195" y="305" font-size="24" fill="#172b40" text-anchor="start">解除 Certificate 上的舊 Ingress ownerReferences（不刪 Secret）</text>
+
+    <path d="M500 342 L500 374" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M490 362 L500 374 L510 362" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="50" y="380" width="900" height="96" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="84" y="424" font-size="25" font-weight="700" fill="#2f7d4f" text-anchor="start">步驟 3</text>
+    <text x="195" y="424" font-size="24" font-weight="700" fill="#172b40" text-anchor="start">核對 Certificate 與 Secret 的 UID、雜湊與版本皆不變</text>
+    <text x="195" y="459" font-size="22" fill="#4a5d70" text-anchor="start">再對續期窗口內的憑證實測一次 DNS-01 續期，確認 443 指紋更新</text>
+
+    <rect x="50" y="502" width="900" height="84" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="553" font-size="25" fill="#172b40" text-anchor="middle">「原本的 Ready 還在」只代表沒壞，實際續期簽發過才算驗收完成</text>
+  </g>
+</svg>

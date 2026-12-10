@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description">
+  <title id="title">一小時 WebSocket 實測：直連與公網代理</title>
+  <desc id="description">前置 proxy_timeout 調到 4000 秒後，直連 HTTP 與 HTTPS 在完全閒置不送 ping 下，3605 秒後仍能 echo 回傳；經 Cloudflare 代理完全閒置約 125 秒就中斷，改成每 30 秒 ping/pong 後，3606 秒仍正常回傳。</desc>
+  <rect width="1000" height="720" fill="#ffffff"/>
+  <g font-family="Noto Sans CJK TC, sans-serif">
+    <text x="500" y="64" font-size="38" font-weight="700" fill="#172b40" text-anchor="middle">一小時 WebSocket 實測：直連 vs 公網代理</text>
+    <text x="500" y="106" font-size="25" fill="#4a5d70" text-anchor="middle">前置負載平衡器 proxy_timeout 設為 4000 秒，對臨時 echo 後端實測</text>
+
+    <text x="265" y="172" font-size="30" font-weight="700" fill="#172b40" text-anchor="middle">直連入口（HTTP／HTTPS）</text>
+    <rect x="50" y="196" width="430" height="106" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="265" y="241" font-size="27" font-weight="700" fill="#172b40" text-anchor="middle">完全閒置、不送 ping</text>
+    <text x="265" y="279" font-size="23" fill="#4a5d70" text-anchor="middle">HTTP、LAN HTTPS、VPN HTTPS</text>
+    <path d="M265 308 L265 480" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M255 468 L265 480 L275 468" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="280" y="402" font-size="23" fill="#3d607d" text-anchor="start">等待 3605 秒</text>
+    <rect x="50" y="486" width="430" height="106" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="265" y="531" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">echo 正常回傳</text>
+    <text x="265" y="569" font-size="23" fill="#4a5d70" text-anchor="middle">三條直連路徑皆通過</text>
+
+    <path d="M500 148 L500 598" stroke="#c3ccd6" stroke-width="2"/>
+
+    <text x="735" y="172" font-size="30" font-weight="700" fill="#172b40" text-anchor="middle">經 Cloudflare 代理</text>
+    <rect x="520" y="196" width="430" height="80" rx="12" fill="#f0f5fa" stroke="#60758a" stroke-width="3"/>
+    <text x="735" y="246" font-size="27" font-weight="700" fill="#172b40" text-anchor="middle">完全閒置、不送 ping</text>
+    <path d="M735 282 L735 336" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M725 324 L735 336 L745 324" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="750" y="317" font-size="22" fill="#3d607d" text-anchor="start">約 125 秒</text>
+    <rect x="520" y="342" width="430" height="84" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
+    <text x="735" y="393" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">連線中斷（無流量撐不到 1 小時）</text>
+    <path d="M735 432 L735 480" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M725 468 L735 480 L745 468" fill="none" stroke="#3d607d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="748" y="464" font-size="21" fill="#3d607d" text-anchor="start">每 30 秒 ping/pong</text>
+    <rect x="520" y="486" width="430" height="106" rx="12" fill="#e8f5ec" stroke="#2f7d4f" stroke-width="3"/>
+    <text x="735" y="531" font-size="28" font-weight="700" fill="#172b40" text-anchor="middle">3606 秒後 echo 通過</text>
+    <text x="735" y="569" font-size="23" fill="#4a5d70" text-anchor="middle">需靠應用層心跳維持連線</text>
+
+    <rect x="50" y="616" width="900" height="80" rx="12" fill="#e8f0fb" stroke="#2f5f9e" stroke-width="3"/>
+    <text x="500" y="665" font-size="25" fill="#172b40" text-anchor="middle">直連撐得住不代表經過代理也撐得住，每條路徑都要分開實測</text>
+  </g>
+</svg>
