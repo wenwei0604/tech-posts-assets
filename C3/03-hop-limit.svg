@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="402" viewBox="0 0 640 402">
-<title>先排順序，再開第一棒</title><desc>PM 先數需要幾個角色；當時測試設成兩棒，三棒請求在派出第一個子任務前就停下來。</desc>
+<title>先排順序，再開第一棒</title><desc>Coordinator 先數需要幾個角色。測試上限是兩棒，三棒的請求會在派出第一棒前停下來。</desc>
 <rect width="640" height="402" fill="#fbfaf5"/>
 <text x="25" y="48" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#193943">先排順序，再開第一棒</text>
 <rect x="24" y="72" width="592" height="83" rx="12" fill="#e1ebf4"/>
@@ -8,7 +8,7 @@
 <path d="M80 155 V321 H115 M80 214 H115" stroke="#52747a" stroke-width="3" fill="none"/>
 <rect x="111" y="174" width="503" height="92" rx="12" fill="#dceee7"/>
 <text x="130" y="210" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#193943">兩棒以內</text>
-<text x="130" y="249" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">依序派工，每棒回到 PM</text>
+<text x="130" y="249" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">每棒做完都回報給 Coordinator</text>
 <rect x="111" y="280" width="503" height="92" rx="12" fill="#f5e6ce"/>
 <text x="130" y="316" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#193943">需要三棒</text>
 <text x="130" y="355" font-family="Noto Sans CJK TC, sans-serif" font-size="26" font-weight="400" text-anchor="start" fill="#193943">請人拆題，子任務數為零</text>
