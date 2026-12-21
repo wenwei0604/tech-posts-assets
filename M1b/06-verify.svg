@@ -17,6 +17,6 @@
     <text x="574" y="456" font-size="22" fill="#b45f1c" text-anchor="start">不是</text>
     <rect x="650" y="418" width="310" height="104" rx="12" fill="#fdf0e6" stroke="#b45f1c" stroke-width="3"/>
     <text x="805" y="461.55" font-size="26" font-weight="700" fill="#172b40" text-anchor="middle">其他規則 firing</text>
-    <text x="805" y="496.65" font-size="22" fill="#4a5d70" text-anchor="middle">先看第五關坑 1</text>
+    <text x="805" y="496.65" font-size="22" fill="#4a5d70" text-anchor="middle">先核對抓取設定</text>
   </g>
 </svg>
